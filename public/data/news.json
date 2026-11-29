@@ -1,26 +1,11 @@
 {
-  "generatedAt": "2026-11-29T06:43:29.656Z",
-  "nextUpdate": "2026-11-29T18:00:00.000Z",
+  "generatedAt": "2026-11-29T20:13:30.064Z",
+  "nextUpdate": "2026-11-30T08:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 176,
+  "totalCollected": 156,
   "articleCount": 60,
   "articles": [
-    {
-      "id": "c7bcaed31e9f",
-      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-      "summary": "Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 23 # Comments: 13",
-      "url": "https://github.com/webbrain-one/webbrain",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 13,
-      "publishedAt": "2026-11-29T02:52:45.000Z"
-    },
     {
       "id": "669e27ef09c3",
       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -79,7 +64,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
       "id": "2c1930c3e989",
@@ -95,37 +80,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
-    },
-    {
-      "id": "aafe6aad3cc2",
-      "title": "The day open source died: a story about Minecraft, Bukkit, and the GPL",
-      "summary": "Article URL: https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/ Comments URL: https://news.ycombinator.com/item?id=50685294 Points: 1 # Comments: 1",
-      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 6,
-      "publishedAt": "2026-11-29T05:33:01.000Z"
-    },
-    {
-      "id": "ebd18ae3faee",
-      "title": "Linger – Open-source, local, personal agent",
-      "summary": "Article URL: https://github.com/simplexai-labs/linger Comments URL: https://news.ycombinator.com/item?id=50685203 Points: 2 # Comments: 0",
-      "url": "https://github.com/simplexai-labs/linger",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-11-29T05:15:41.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
       "id": "ec12ce5b7185",
@@ -196,21 +151,6 @@
       ],
       "score": 6,
       "publishedAt": "2026-09-22T00:00:00.000Z"
-    },
-    {
-      "id": "ebef81cb5ffa",
-      "title": "Show HN: Appstore for your AI (that also checks for malware)",
-      "summary": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SH",
-      "url": "https://calyban.com/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-11-29T05:27:07.000Z"
     },
     {
       "id": "8ae1210ce877",
@@ -300,7 +240,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
       "id": "c2a8f386f05a",
@@ -315,13 +255,13 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
-      "id": "9f6c90a2e2a8",
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates. The article Robotics startup Embo raises $110 million in seed funding to build ",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "id": "1aa4299ae202",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas N",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -329,7 +269,21 @@
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-11-28T10:48:18.000Z"
+      "publishedAt": "2026-11-29T14:00:22.000Z"
+    },
+    {
+      "id": "933c241769f8",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages c",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-11-29T12:37:38.000Z"
     },
     {
       "id": "9338cf3c4899",
@@ -431,7 +385,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
       "id": "e7954e934545",
@@ -445,64 +399,22 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
-      "id": "99db96a75966",
-      "title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
-      "summary": "Article URL: https://github.com/raycollabs/laiaric Comments URL: https://news.ycombinator.com/item?id=50685539 Points: 1 # Comments: 0",
-      "url": "https://github.com/raycollabs/laiaric",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-29T06:36:08.000Z"
-    },
-    {
-      "id": "5f35302f4dd8",
-      "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
-      "summary": "Article URL: https://github.com/ccygod/evolving-profile Comments URL: https://news.ycombinator.com/item?id=50685191 Points: 2 # Comments: 0",
-      "url": "https://github.com/ccygod/evolving-profile",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "133a2f0352d1",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography ",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-11-29T05:11:13.000Z"
-    },
-    {
-      "id": "8c7a08832cf6",
-      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster Comments URL: https://news.ycombinator.com/item?id=50684534 Points: 20 # Comments: 4",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-29T02:49:46.000Z"
-    },
-    {
-      "id": "f682952ed7d3",
-      "title": "Show HN: Compunity – Local LLM with Monitoring",
-      "summary": "Hi HN, I used local llm for me and clients, but monitoring was not so good. Thats why i built compunity for us. Its super early, but i thought - why not building it based on your feedback. Let me know what you need i will build it in 24h. Masih Minawal Comments URL: https://news.ycombinator.com/item?id=50683931 Points: 2 # Comments: 0",
-      "url": "https://compunity.ai/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-29T01:08:03.000Z"
+      "publishedAt": "2026-11-29T19:04:31.000Z"
     },
     {
       "id": "44da6adf97db",
@@ -518,50 +430,6 @@
       ],
       "score": 3,
       "publishedAt": "2026-11-28T13:42:00.000Z"
-    },
-    {
-      "id": "04646d17af71",
-      "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-      "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg report",
-      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-27T18:27:02.000Z"
-    },
-    {
-      "id": "eaad014bf851",
-      "title": "Three studies from Meta and AMI Labs back Yann LeCun&#039;s bet on JEPA world models over large language models",
-      "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, though the pieces still need to grow together. The article Three studies from Meta and AMI Labs back Y",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-27T16:58:56.000Z"
-    },
-    {
-      "id": "ae011ea2f927",
-      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork appeared first on The Decode",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-27T16:05:23.000Z"
     },
     {
       "id": "4b03280dd98b",
@@ -760,7 +628,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
       "id": "afc24024fc7a",
@@ -774,7 +642,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
       "id": "1a2dbb8036c8",
@@ -788,41 +656,13 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-29T06:43:29.000Z"
+      "publishedAt": "2026-11-29T20:13:30.000Z"
     },
     {
-      "id": "d9dbcd3c32c5",
-      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-      "summary": "Article URL: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1 Comments URL: https://news.ycombinator.com/item?id=50685253 Points: 7 # Comments: 0",
-      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-29T05:24:19.000Z"
-    },
-    {
-      "id": "3e891830a8f5",
-      "title": "Magi-2: A 480B Frontier Video Generation Model",
-      "summary": "Article URL: https://sand.ai/blog/magi-2/ Comments URL: https://news.ycombinator.com/item?id=50683698 Points: 2 # Comments: 0",
-      "url": "https://sand.ai/blog/magi-2/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-29T00:28:01.000Z"
-    },
-    {
-      "id": "0d3994f3f94c",
-      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged co",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
+      "id": "e8ca3ac17c45",
+      "title": "AI&#039;s 22-minute archive find has historians wondering whether their math moment has arrived",
+      "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI&#039;s 22-minute archive find has historians wondering wh",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -830,7 +670,21 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-27T19:38:37.000Z"
+      "publishedAt": "2026-11-29T10:14:12.000Z"
+    },
+    {
+      "id": "3ecb81d63ef6",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-29T09:35:23.000Z"
     },
     {
       "id": "82f3eeea0c53",
@@ -873,6 +727,152 @@
       ],
       "score": 2,
       "publishedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "id": "f01fc972518e",
+      "title": "llm-gemini 0.38.1",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-20T03:01:57.000Z"
+    },
+    {
+      "id": "6085dacbd78e",
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-19T17:00:00.000Z"
+    },
+    {
+      "id": "0bc6d319d529",
+      "title": "llm-gemini 0.38",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-18T23:59:20.000Z"
+    },
+    {
+      "id": "aa4ccbea84a2",
+      "title": "Put Gemini to work for you",
+      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "id": "ad4920ebfdfd",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-12T18:00:00.000Z"
+    },
+    {
+      "id": "89f18e75ebd8",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-10T14:00:00.000Z"
+    },
+    {
+      "id": "12960046aa40",
+      "title": "Build specialized multimodal models with LFM3",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-27T17:16:52.000Z"
+    },
+    {
+      "id": "737f413af0b7",
+      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+      "summary": "",
+      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-22T22:24:34.000Z"
+    },
+    {
+      "id": "2035386f90b7",
+      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-02T04:01:31.000Z"
+    },
+    {
+      "id": "1f4a554892a3",
+      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-29T13:07:00.000Z"
     }
   ]
 }
