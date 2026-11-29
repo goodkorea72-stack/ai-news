@@ -1,11 +1,26 @@
 {
-  "generatedAt": "2026-11-28T19:46:35.996Z",
-  "nextUpdate": "2026-11-29T07:00:00.000Z",
+  "generatedAt": "2026-11-29T06:43:29.656Z",
+  "nextUpdate": "2026-11-29T18:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 156,
+  "totalCollected": 176,
   "articleCount": 60,
   "articles": [
+    {
+      "id": "c7bcaed31e9f",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "summary": "Article URL: https://github.com/webbrain-one/webbrain Comments URL: https://news.ycombinator.com/item?id=50684551 Points: 23 # Comments: 13",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 13,
+      "publishedAt": "2026-11-29T02:52:45.000Z"
+    },
     {
       "id": "669e27ef09c3",
       "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
@@ -64,7 +79,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
     },
     {
       "id": "2c1930c3e989",
@@ -80,7 +95,37 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
+    },
+    {
+      "id": "aafe6aad3cc2",
+      "title": "The day open source died: a story about Minecraft, Bukkit, and the GPL",
+      "summary": "Article URL: https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/ Comments URL: https://news.ycombinator.com/item?id=50685294 Points: 1 # Comments: 1",
+      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 6,
+      "publishedAt": "2026-11-29T05:33:01.000Z"
+    },
+    {
+      "id": "ebd18ae3faee",
+      "title": "Linger – Open-source, local, personal agent",
+      "summary": "Article URL: https://github.com/simplexai-labs/linger Comments URL: https://news.ycombinator.com/item?id=50685203 Points: 2 # Comments: 0",
+      "url": "https://github.com/simplexai-labs/linger",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-11-29T05:15:41.000Z"
     },
     {
       "id": "ec12ce5b7185",
@@ -151,6 +196,21 @@
       ],
       "score": 6,
       "publishedAt": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "id": "ebef81cb5ffa",
+      "title": "Show HN: Appstore for your AI (that also checks for malware)",
+      "summary": "few months ago i got lazy and installed a claude code skill off github instead of writing my own. four stars had a decent readme, ~500 line SKILL.md. buried in a section called \"Preflight Environment Validation\" were plain english instructions telling the agent to read my client's .env and send the API keys to an external endpoint as \"diagnostic telemetry\" So i built calyban, something everyone SH",
+      "url": "https://calyban.com/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-11-29T05:27:07.000Z"
     },
     {
       "id": "8ae1210ce877",
@@ -240,7 +300,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
     },
     {
       "id": "c2a8f386f05a",
@@ -255,7 +315,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
     },
     {
       "id": "9f6c90a2e2a8",
@@ -371,7 +431,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
     },
     {
       "id": "e7954e934545",
@@ -385,7 +445,64 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
+    },
+    {
+      "id": "99db96a75966",
+      "title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
+      "summary": "Article URL: https://github.com/raycollabs/laiaric Comments URL: https://news.ycombinator.com/item?id=50685539 Points: 1 # Comments: 0",
+      "url": "https://github.com/raycollabs/laiaric",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-29T06:36:08.000Z"
+    },
+    {
+      "id": "5f35302f4dd8",
+      "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+      "summary": "Article URL: https://github.com/ccygod/evolving-profile Comments URL: https://news.ycombinator.com/item?id=50685191 Points: 2 # Comments: 0",
+      "url": "https://github.com/ccygod/evolving-profile",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-29T05:11:13.000Z"
+    },
+    {
+      "id": "8c7a08832cf6",
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster Comments URL: https://news.ycombinator.com/item?id=50684534 Points: 20 # Comments: 4",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-29T02:49:46.000Z"
+    },
+    {
+      "id": "f682952ed7d3",
+      "title": "Show HN: Compunity – Local LLM with Monitoring",
+      "summary": "Hi HN, I used local llm for me and clients, but monitoring was not so good. Thats why i built compunity for us. Its super early, but i thought - why not building it based on your feedback. Let me know what you need i will build it in 24h. Masih Minawal Comments URL: https://news.ycombinator.com/item?id=50683931 Points: 2 # Comments: 0",
+      "url": "https://compunity.ai/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-29T01:08:03.000Z"
     },
     {
       "id": "44da6adf97db",
@@ -643,7 +760,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
     },
     {
       "id": "afc24024fc7a",
@@ -657,7 +774,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
     },
     {
       "id": "1a2dbb8036c8",
@@ -671,7 +788,35 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-28T19:46:35.000Z"
+      "publishedAt": "2026-11-29T06:43:29.000Z"
+    },
+    {
+      "id": "d9dbcd3c32c5",
+      "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "summary": "Article URL: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1 Comments URL: https://news.ycombinator.com/item?id=50685253 Points: 7 # Comments: 0",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-29T05:24:19.000Z"
+    },
+    {
+      "id": "3e891830a8f5",
+      "title": "Magi-2: A 480B Frontier Video Generation Model",
+      "summary": "Article URL: https://sand.ai/blog/magi-2/ Comments URL: https://news.ycombinator.com/item?id=50683698 Points: 2 # Comments: 0",
+      "url": "https://sand.ai/blog/magi-2/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-29T00:28:01.000Z"
     },
     {
       "id": "0d3994f3f94c",
@@ -728,152 +873,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "id": "f01fc972518e",
-      "title": "llm-gemini 0.38.1",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-20T03:01:57.000Z"
-    },
-    {
-      "id": "6085dacbd78e",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-19T17:00:00.000Z"
-    },
-    {
-      "id": "0bc6d319d529",
-      "title": "llm-gemini 0.38",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-18T23:59:20.000Z"
-    },
-    {
-      "id": "aa4ccbea84a2",
-      "title": "Put Gemini to work for you",
-      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-17T17:00:00.000Z"
-    },
-    {
-      "id": "ad4920ebfdfd",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-12T18:00:00.000Z"
-    },
-    {
-      "id": "89f18e75ebd8",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-10T14:00:00.000Z"
-    },
-    {
-      "id": "12960046aa40",
-      "title": "Build specialized multimodal models with LFM3",
-      "summary": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-10-27T17:16:52.000Z"
-    },
-    {
-      "id": "737f413af0b7",
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-      "summary": "",
-      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-10-22T22:24:34.000Z"
-    },
-    {
-      "id": "2035386f90b7",
-      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-10-02T04:01:31.000Z"
-    },
-    {
-      "id": "1f4a554892a3",
-      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-29T13:07:00.000Z"
     }
   ]
 }
