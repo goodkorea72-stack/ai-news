@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-11-30T07:25:21.404Z",
-  "nextUpdate": "2026-11-30T19:00:00.000Z",
+  "generatedAt": "2026-12-01T01:34:31.661Z",
+  "nextUpdate": "2026-12-01T13:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
   "totalCollected": 156,
   "articleCount": 60,
   "articles": [
     {
-      "id": "669e27ef09c3",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
+      "id": "4d09fe0ede4a",
+      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+      "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
-        "industry"
+        "new_model"
       ],
       "score": 7,
-      "publishedAt": "2026-11-26T05:05:36.000Z"
+      "publishedAt": "2026-11-30T19:10:31.000Z"
     },
     {
       "id": "a0a3a9608043",
@@ -64,7 +64,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
       "id": "2c1930c3e989",
@@ -80,21 +80,36 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
-      "id": "ec12ce5b7185",
-      "title": "Google Deepmind&#039;s \"Humanity&#039;s First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-      "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind&#039;s \"Humanity&#039;s First Exam",
-      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "id": "099bcc0e0b2a",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 6,
+      "publishedAt": "2026-11-30T22:15:02.000Z"
+    },
+    {
+      "id": "0f03ed5390e1",
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic ",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
       "category": [
-        "new_model"
+        "new_model",
+        "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-11-28T11:12:30.000Z"
+      "publishedAt": "2026-11-30T14:55:18.000Z"
     },
     {
       "id": "615683b8febc",
@@ -153,10 +168,10 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
-      "id": "8ae1210ce877",
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the stu",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "id": "ca6ed186db10",
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -165,7 +180,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-11-28T18:46:09.000Z"
+      "publishedAt": "2026-11-30T20:00:35.000Z"
     },
     {
       "id": "6cec1232394d",
@@ -213,21 +228,6 @@
       "publishedAt": "2026-11-11T18:00:00.000Z"
     },
     {
-      "id": "c96bfd28b36f",
-      "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
-      "summary": "",
-      "url": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-08-13T17:16:04.000Z"
-    },
-    {
       "id": "2f1218dbc68c",
       "title": "openvinotoolkit / openvino (C++)",
       "summary": "GitHub 인기 오픈소스 프로젝트: OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
@@ -240,7 +240,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
       "id": "c2a8f386f05a",
@@ -255,7 +255,22 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
+    },
+    {
+      "id": "95a555f99d3d",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-11-30T17:00:00.000Z"
     },
     {
       "id": "1aa4299ae202",
@@ -330,20 +345,6 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "70c0b23aa346",
-      "title": "Gemini 4 Argon: Built to solve your hardest problems",
-      "summary": "We’re giving developers, enterprises, scientists, and consumers access to Gemini 4 Argon, our latest frontier model.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-10-13T16:00:00.000Z"
-    },
-    {
       "id": "d5e9b9a87420",
       "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
       "summary": "",
@@ -385,7 +386,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
       "id": "e7954e934545",
@@ -399,37 +400,21 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
-      "id": "133a2f0352d1",
-      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography ",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "369d94f6a910",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
-        "new_model",
-        "industry"
+        "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-11-29T19:04:31.000Z"
-    },
-    {
-      "id": "44da6adf97db",
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. T",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-11-28T13:42:00.000Z"
+      "publishedAt": "2026-11-30T15:10:01.000Z"
     },
     {
       "id": "4b03280dd98b",
@@ -628,21 +613,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
-    },
-    {
-      "id": "afc24024fc7a",
-      "title": "firecrawl / firecrawl (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
       "id": "1a2dbb8036c8",
@@ -656,13 +627,13 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-30T07:25:08.000Z"
+      "publishedAt": "2026-12-01T01:34:30.000Z"
     },
     {
-      "id": "e8ca3ac17c45",
-      "title": "AI&#039;s 22-minute archive find has historians wondering whether their math moment has arrived",
-      "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI&#039;s 22-minute archive find has historians wondering wh",
-      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "id": "14bdc66f5b04",
+      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+      "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence ",
+      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -670,21 +641,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-11-29T10:14:12.000Z"
-    },
-    {
-      "id": "3ecb81d63ef6",
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-      "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
-      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-29T09:35:23.000Z"
+      "publishedAt": "2026-11-30T19:38:08.000Z"
     },
     {
       "id": "82f3eeea0c53",
@@ -873,6 +830,48 @@
       ],
       "score": 2,
       "publishedAt": "2026-09-29T13:07:00.000Z"
+    },
+    {
+      "id": "31b1ab840744",
+      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+      "summary": "",
+      "url": "https://huggingface.co/blog/evaleval-aisi",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "id": "1fc8f7f56947",
+      "title": "Give Your Coding Agents a Memory You Own",
+      "summary": "",
+      "url": "https://huggingface.co/blog/funes",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "id": "43e3a994b253",
+      "title": "How Much Memory Does Your Agent Actually Need?",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-08-18T18:09:38.000Z"
     }
   ]
 }
