@@ -1,25 +1,26 @@
 {
-  "generatedAt": "2026-12-01T01:34:31.661Z",
-  "nextUpdate": "2026-12-01T13:00:00.000Z",
+  "generatedAt": "2026-12-02T10:31:15.900Z",
+  "nextUpdate": "2026-12-02T22:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 156,
+  "totalCollected": 176,
   "articleCount": 60,
   "articles": [
     {
-      "id": "4d09fe0ede4a",
-      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
-      "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers appeared first on The Decoder .",
-      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "id": "2ef577f11b49",
+      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+      "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of ",
+      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
       "category": [
         "open_source",
-        "new_model"
+        "new_model",
+        "industry"
       ],
-      "score": 7,
-      "publishedAt": "2026-11-30T19:10:31.000Z"
+      "score": 8,
+      "publishedAt": "2026-12-01T17:08:05.000Z"
     },
     {
       "id": "a0a3a9608043",
@@ -64,7 +65,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
     },
     {
       "id": "2c1930c3e989",
@@ -80,7 +81,55 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
+    },
+    {
+      "id": "c0bb1dfd310c",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 114 # Comments: 23",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-02T08:41:23.000Z"
+    },
+    {
+      "id": "36b5768323c6",
+      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+      "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-01T21:12:55.000Z"
+    },
+    {
+      "id": "5c8f9031b0cc",
+      "title": "Amazon pitches open-weight model Ergo against China&#039;s top AI, but restricts resellers above $20 million",
+      "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than $20 million in revenue need",
+      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-01T20:34:41.000Z"
     },
     {
       "id": "099bcc0e0b2a",
@@ -95,21 +144,6 @@
       ],
       "score": 6,
       "publishedAt": "2026-11-30T22:15:02.000Z"
-    },
-    {
-      "id": "0f03ed5390e1",
-      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic ",
-      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-11-30T14:55:18.000Z"
     },
     {
       "id": "615683b8febc",
@@ -166,21 +200,6 @@
       ],
       "score": 6,
       "publishedAt": "2026-09-22T00:00:00.000Z"
-    },
-    {
-      "id": "ca6ed186db10",
-      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
-      "summary": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it",
-      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-11-30T20:00:35.000Z"
     },
     {
       "id": "6cec1232394d",
@@ -240,7 +259,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
     },
     {
       "id": "c2a8f386f05a",
@@ -255,7 +274,36 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
+    },
+    {
+      "id": "3eb97e321601",
+      "title": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
+      "summary": "Article URL: https://troupekit.org Comments URL: https://news.ycombinator.com/item?id=50726942 Points: 3 # Comments: 0",
+      "url": "https://troupekit.org",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-02T09:19:54.000Z"
+    },
+    {
+      "id": "ca13b1336fbf",
+      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much as Anthropic. The article OpenAI struggles to close $20 billion funding round as ",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-01T13:29:36.000Z"
     },
     {
       "id": "95a555f99d3d",
@@ -271,34 +319,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "id": "1aa4299ae202",
-      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-      "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas N",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-11-29T14:00:22.000Z"
-    },
-    {
-      "id": "933c241769f8",
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages c",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-11-29T12:37:38.000Z"
     },
     {
       "id": "9338cf3c4899",
@@ -386,7 +406,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
     },
     {
       "id": "e7954e934545",
@@ -400,7 +420,66 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
+    },
+    {
+      "id": "43f13110e9e6",
+      "title": "An open-source scanner that finds wasted LLM tokens in your code",
+      "summary": "Article URL: https://github.com/florijan12/llm-cost-audit Comments URL: https://news.ycombinator.com/item?id=50727063 Points: 1 # Comments: 0",
+      "url": "https://github.com/florijan12/llm-cost-audit",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-02T09:39:03.000Z"
+    },
+    {
+      "id": "dc85ba76967f",
+      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpa",
+      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-01T19:57:20.000Z"
+    },
+    {
+      "id": "7172eb6b8267",
+      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+      "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search int",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-01T18:19:21.000Z"
+    },
+    {
+      "id": "441590bb5fef",
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-01T12:28:12.000Z"
     },
     {
       "id": "369d94f6a910",
@@ -613,12 +692,12 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
     },
     {
       "id": "1a2dbb8036c8",
       "title": "cathrynlavery / diagram-design (HTML)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
@@ -627,21 +706,21 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-01T01:34:30.000Z"
+      "publishedAt": "2026-12-02T10:31:02.000Z"
     },
     {
-      "id": "14bdc66f5b04",
-      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
-      "summary": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence ",
-      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+      "id": "bc2eb3b8ce14",
+      "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+      "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Ga",
+      "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
       "category": [
-        "new_model"
+        "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-11-30T19:38:08.000Z"
+      "publishedAt": "2026-12-01T12:31:34.000Z"
     },
     {
       "id": "82f3eeea0c53",
@@ -686,23 +765,6 @@
       "publishedAt": "2026-11-23T00:00:00.000Z"
     },
     {
-      "id": "f01fc972518e",
-      "title": "llm-gemini 0.38.1",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-20T03:01:57.000Z"
-    },
-    {
       "id": "6085dacbd78e",
       "title": "Walter Isaacson on curiosity and creativity in the AI age.",
       "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
@@ -715,23 +777,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-11-19T17:00:00.000Z"
-    },
-    {
-      "id": "0bc6d319d529",
-      "title": "llm-gemini 0.38",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-18T23:59:20.000Z"
     },
     {
       "id": "aa4ccbea84a2",
@@ -830,48 +875,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-09-29T13:07:00.000Z"
-    },
-    {
-      "id": "31b1ab840744",
-      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
-      "summary": "",
-      "url": "https://huggingface.co/blog/evaleval-aisi",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-22T00:00:00.000Z"
-    },
-    {
-      "id": "1fc8f7f56947",
-      "title": "Give Your Coding Agents a Memory You Own",
-      "summary": "",
-      "url": "https://huggingface.co/blog/funes",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-03T00:00:00.000Z"
-    },
-    {
-      "id": "43e3a994b253",
-      "title": "How Much Memory Does Your Agent Actually Need?",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-08-18T18:09:38.000Z"
     }
   ]
 }
