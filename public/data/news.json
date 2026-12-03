@@ -1,16 +1,60 @@
 {
-  "generatedAt": "2026-12-02T10:31:15.900Z",
-  "nextUpdate": "2026-12-02T22:00:00.000Z",
+  "generatedAt": "2026-12-03T14:50:23.789Z",
+  "nextUpdate": "2026-12-04T02:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
   "totalCollected": 176,
   "articleCount": 60,
   "articles": [
     {
-      "id": "2ef577f11b49",
-      "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
-      "summary": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of ",
-      "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+      "id": "e55fa4a5c344",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language mode",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 10,
+      "publishedAt": "2026-12-03T14:00:08.000Z"
+    },
+    {
+      "id": "f0ec0b0d2f54",
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increa",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 8,
+      "publishedAt": "2026-12-03T14:15:24.000Z"
+    },
+    {
+      "id": "0a9e2bcbaac3",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on",
+      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 7,
+      "publishedAt": "2026-12-02T14:43:22.000Z"
+    },
+    {
+      "id": "4fcbb139bb13",
+      "title": "Google Deepmind&#039;s new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researcher",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -19,8 +63,8 @@
         "new_model",
         "industry"
       ],
-      "score": 8,
-      "publishedAt": "2026-12-01T17:08:05.000Z"
+      "score": 7,
+      "publishedAt": "2026-12-02T12:59:04.000Z"
     },
     {
       "id": "a0a3a9608043",
@@ -65,7 +109,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
       "id": "2c1930c3e989",
@@ -81,55 +125,35 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
-      "id": "c0bb1dfd310c",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 114 # Comments: 23",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "id": "0c087e1203df",
+      "title": "Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch",
+      "summary": "Article URL: https://sprite32.com Comments URL: https://news.ycombinator.com/item?id=50746026 Points: 2 # Comments: 1",
+      "url": "https://sprite32.com",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
       "category": [
-        "open_source",
-        "new_model",
-        "industry"
+        "open_source"
       ],
       "score": 6,
-      "publishedAt": "2026-12-02T08:41:23.000Z"
+      "publishedAt": "2026-12-03T14:16:30.000Z"
     },
     {
-      "id": "36b5768323c6",
-      "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-      "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder .",
-      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "d85c49e30804",
+      "title": "MiniCPM5-15B-A2.5B is the best open model with <4B active parameters",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters Comments URL: https://news.ycombinator.com/item?id=50745955 Points: 1 # Comments: 0",
+      "url": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
       "category": [
-        "open_source",
-        "new_model",
-        "industry"
+        "open_source"
       ],
       "score": 6,
-      "publishedAt": "2026-12-01T21:12:55.000Z"
-    },
-    {
-      "id": "5c8f9031b0cc",
-      "title": "Amazon pitches open-weight model Ergo against China&#039;s top AI, but restricts resellers above $20 million",
-      "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than $20 million in revenue need",
-      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-01T20:34:41.000Z"
+      "publishedAt": "2026-12-03T14:12:04.000Z"
     },
     {
       "id": "099bcc0e0b2a",
@@ -202,6 +226,21 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
+      "id": "57218d7f73ed",
+      "title": "Frontier Open Weight Model – Amazon Ergo",
+      "summary": "Article URL: https://aws.amazon.com/products/ergo/ Comments URL: https://news.ycombinator.com/item?id=50746417 Points: 1 # Comments: 0",
+      "url": "https://aws.amazon.com/products/ergo/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "new_model"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-03T14:40:45.000Z"
+    },
+    {
       "id": "6cec1232394d",
       "title": "Introducing Tool Retrieval in the Gemini API",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
@@ -259,7 +298,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
       "id": "c2a8f386f05a",
@@ -274,28 +313,28 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
-      "id": "3eb97e321601",
-      "title": "Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash",
-      "summary": "Article URL: https://troupekit.org Comments URL: https://news.ycombinator.com/item?id=50726942 Points: 3 # Comments: 0",
-      "url": "https://troupekit.org",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "bf5eeb1ff43d",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis. The article Google launches rea",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
-        "open_source",
+        "new_model",
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-02T09:19:54.000Z"
+      "publishedAt": "2026-12-02T19:43:05.000Z"
     },
     {
-      "id": "ca13b1336fbf",
-      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-      "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearly 24 times as much as Anthropic. The article OpenAI struggles to close $20 billion funding round as ",
-      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "id": "a1505d0a08e3",
+      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets ",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -303,7 +342,22 @@
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-01T13:29:36.000Z"
+      "publishedAt": "2026-12-02T18:09:49.000Z"
+    },
+    {
+      "id": "3a42d2a353de",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-02T15:59:23.000Z"
     },
     {
       "id": "95a555f99d3d",
@@ -406,7 +460,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
       "id": "e7954e934545",
@@ -420,13 +474,28 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
-      "id": "43f13110e9e6",
-      "title": "An open-source scanner that finds wasted LLM tokens in your code",
-      "summary": "Article URL: https://github.com/florijan12/llm-cost-audit Comments URL: https://news.ycombinator.com/item?id=50727063 Points: 1 # Comments: 0",
-      "url": "https://github.com/florijan12/llm-cost-audit",
+      "id": "961605a6ca45",
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany&#039;s cyber agency joins a transatlantic AI warning",
+      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something. Yes, it's a big deal\" and \"this",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-03T14:21:39.000Z"
+    },
+    {
+      "id": "0cb432a817be",
+      "title": "Show HN: No-Mo open source Mosyle Detector",
+      "summary": "Helps detect and explain what's installed and write an email back from a hidden icloud address to ask why. Comments URL: https://news.ycombinator.com/item?id=50745772 Points: 1 # Comments: 0",
+      "url": "https://no-mo.org/",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
@@ -434,13 +503,13 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-02T09:39:03.000Z"
+      "publishedAt": "2026-12-03T13:59:54.000Z"
     },
     {
-      "id": "dc85ba76967f",
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "summary": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpa",
-      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+      "id": "6df8d45e3241",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mist",
+      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -449,37 +518,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-01T19:57:20.000Z"
-    },
-    {
-      "id": "7172eb6b8267",
-      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-      "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search int",
-      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-01T18:19:21.000Z"
-    },
-    {
-      "id": "441590bb5fef",
-      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-      "summary": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
-      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-01T12:28:12.000Z"
+      "publishedAt": "2026-12-02T20:37:49.000Z"
     },
     {
       "id": "369d94f6a910",
@@ -667,20 +706,6 @@
       "publishedAt": "2026-08-25T11:39:24.000Z"
     },
     {
-      "id": "6d7eaed422a4",
-      "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
-      "summary": "",
-      "url": "https://huggingface.co/blog/multi-vector-encoder",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-08-18T00:00:00.000Z"
-    },
-    {
       "id": "8bfdb7121715",
       "title": "elementalsouls / Claude-BugHunter (Python)",
       "summary": "GitHub 인기 오픈소스 프로젝트: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
@@ -692,7 +717,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
       "id": "1a2dbb8036c8",
@@ -706,21 +731,35 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-02T10:31:02.000Z"
+      "publishedAt": "2026-12-03T14:50:13.000Z"
     },
     {
-      "id": "bc2eb3b8ce14",
-      "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-      "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Ga",
-      "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "8601cdd123dd",
+      "title": "Stress-Testing 29 AI Models on African SMS, USSD, and Calls (1 Cleared 80%)",
+      "summary": "Article URL: https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/ Comments URL: https://news.ycombinator.com/item?id=50746233 Points: 1 # Comments: 0",
+      "url": "https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-03T14:29:09.000Z"
+    },
+    {
+      "id": "129a4bc34819",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-01T12:31:34.000Z"
+      "publishedAt": "2026-11-28T00:00:00.000Z"
     },
     {
       "id": "82f3eeea0c53",
@@ -833,48 +872,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-10-27T17:16:52.000Z"
-    },
-    {
-      "id": "737f413af0b7",
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-      "summary": "",
-      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-10-22T22:24:34.000Z"
-    },
-    {
-      "id": "2035386f90b7",
-      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-10-02T04:01:31.000Z"
-    },
-    {
-      "id": "1f4a554892a3",
-      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-29T13:07:00.000Z"
     }
   ]
 }
