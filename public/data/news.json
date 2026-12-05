@@ -1,46 +1,30 @@
 {
-  "generatedAt": "2026-12-05T06:59:04.094Z",
-  "nextUpdate": "2026-12-05T18:00:00.000Z",
+  "generatedAt": "2026-12-05T20:09:52.168Z",
+  "nextUpdate": "2026-12-06T08:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 171,
+  "totalCollected": 174,
   "articleCount": 60,
   "articles": [
     {
-      "id": "7badf7a80b9d",
-      "title": "Alibaba&#039;s new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alib",
-      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "3b3ec03b12fc",
+      "title": "unslothai / unsloth (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
       "category": [
-        "open_source",
-        "industry"
+        "open_source"
       ],
-      "score": 16,
-      "publishedAt": "2026-12-04T10:17:36.000Z"
+      "score": 21,
+      "publishedAt": "2026-12-05T20:09:52.000Z"
     },
     {
-      "id": "bc1b3bd50271",
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Huggin",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 8,
-      "publishedAt": "2026-12-04T17:12:56.000Z"
-    },
-    {
-      "id": "b444abcddd3c",
-      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
-      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder .",
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "id": "1c0bdc8c3bc5",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -49,7 +33,7 @@
         "industry"
       ],
       "score": 7,
-      "publishedAt": "2026-12-04T11:23:35.000Z"
+      "publishedAt": "2026-12-05T20:00:14.000Z"
     },
     {
       "id": "a0a3a9608043",
@@ -80,6 +64,34 @@
       ],
       "score": 7,
       "publishedAt": "2026-08-26T00:00:00.000Z"
+    },
+    {
+      "id": "eeea1bd85771",
+      "title": "Chinese AI developers target Google&#039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google&#039;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-05T16:07:52.000Z"
+    },
+    {
+      "id": "46d3b5b4dd02",
+      "title": "OpenAI&#039;s latest AI models can now break into a complex simulated network without any human help",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI&#039;s latest AI models can now break into a complex simulated netw",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-05T10:29:04.000Z"
     },
     {
       "id": "099bcc0e0b2a",
@@ -152,19 +164,34 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
-      "id": "e195290dbcd5",
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and ",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "id": "c9fec9a251c4",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
       "category": [
-        "open_source",
+        "new_model",
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-04T17:01:32.000Z"
+      "publishedAt": "2026-12-05T20:04:56.000Z"
+    },
+    {
+      "id": "fd2aa9216520",
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder .",
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-05T13:32:45.000Z"
     },
     {
       "id": "6cec1232394d",
@@ -224,50 +251,54 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-05T06:59:04.000Z"
+      "publishedAt": "2026-12-05T20:09:52.000Z"
     },
     {
-      "id": "5a43c239f741",
-      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
-      "summary": "Article URL: https://uikits.tech Comments URL: https://news.ycombinator.com/item?id=50770664 Points: 3 # Comments: 1",
-      "url": "https://uikits.tech",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "a3bd25e9d33d",
+      "title": "jundot / omlx (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "url": "https://github.com/jundot/omlx",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
       "category": [
         "open_source",
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-05T05:39:49.000Z"
+      "publishedAt": "2026-12-05T20:09:52.000Z"
     },
     {
-      "id": "12693f9e4adf",
-      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
-      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including",
-      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "47b8c0814701",
+      "title": "ggml-org / llama.cpp (C++)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: LLM inference in C/C++",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-05T20:09:52.000Z"
+    },
+    {
+      "id": "67654894e618",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
       "category": [
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-04T12:21:26.000Z"
-    },
-    {
-      "id": "9d6cbeae4625",
-      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential An",
-      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-04T11:27:36.000Z"
+      "publishedAt": "2026-12-05T18:13:53.000Z"
     },
     {
       "id": "95a555f99d3d",
@@ -344,10 +375,10 @@
       "publishedAt": "2026-09-01T00:00:00.000Z"
     },
     {
-      "id": "1711aa6705d7",
-      "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
-      "summary": "Article URL: https://github.com/topics/quantization Comments URL: https://news.ycombinator.com/item?id=50771025 Points: 1 # Comments: 0",
-      "url": "https://github.com/topics/quantization",
+      "id": "53871fbe8a79",
+      "title": "LLM Serv on CPU-Only K8s:How Prefix-Affinity Routing Cut Time to First Token 15x",
+      "summary": "Article URL: https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706 Comments URL: https://news.ycombinator.com/item?id=50776236 Points: 1 # Comments: 0",
+      "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
@@ -355,50 +386,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-05T06:58:09.000Z"
-    },
-    {
-      "id": "3fe6aa1e7a5d",
-      "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
-      "summary": "I'm a broke student with ~$50/month spread across random-ass AI plans. I use Claude to distribute work so I built this so my agents know how much usage I have left and can spread work accordingly. Comments URL: https://news.ycombinator.com/item?id=50770648 Points: 3 # Comments: 1",
-      "url": "https://github.com/ashwnn/pulse",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-05T05:36:30.000Z"
-    },
-    {
-      "id": "8bb6edcbc6fa",
-      "title": "Same 4.3B model, 21.66% to 95.84% schema compliance",
-      "summary": "Article URL: https://huggingface.co/xeditai/laiaric-open Comments URL: https://news.ycombinator.com/item?id=50770272 Points: 2 # Comments: 1",
-      "url": "https://huggingface.co/xeditai/laiaric-open",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-05T04:32:18.000Z"
-    },
-    {
-      "id": "36eb8b52143e",
-      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears Comments URL: https://news.ycombinator.com/item?id=50770129 Points: 9 # Comments: 1",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-05T04:02:45.000Z"
+      "publishedAt": "2026-12-05T18:20:25.000Z"
     },
     {
       "id": "ec306576a3ad",
@@ -614,6 +602,20 @@
       "publishedAt": "2026-08-25T11:39:24.000Z"
     },
     {
+      "id": "e28d0e3b4e16",
+      "title": "Alishahryar1 / free-claude-code (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-05T20:09:52.000Z"
+    },
+    {
       "id": "89db4a049c0d",
       "title": "ChromeDevTools / chrome-devtools-mcp (TypeScript)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Chrome DevTools for coding agents",
@@ -625,13 +627,13 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-05T06:59:04.000Z"
+      "publishedAt": "2026-12-05T20:09:52.000Z"
     },
     {
-      "id": "a280f1909754",
-      "title": "SF supe weighing limits on AI labs in indu. districts after new Anthropic lease",
-      "summary": "Article URL: https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/ Comments URL: https://news.ycombinator.com/item?id=50770622 Points: 2 # Comments: 0",
-      "url": "https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/",
+      "id": "ac83036bdea5",
+      "title": "Bottoms-up OpenAI valuation model",
+      "summary": "Article URL: https://twitter.com/getcompoundai/status/2129269632733515838 Comments URL: https://news.ycombinator.com/item?id=50777102 Points: 1 # Comments: 0",
+      "url": "https://twitter.com/getcompoundai/status/2129269632733515838",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
@@ -639,13 +641,13 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-05T05:32:07.000Z"
+      "publishedAt": "2026-12-05T19:44:58.000Z"
     },
     {
-      "id": "49ad6be310c2",
-      "title": "OpenAI growth stalls, reigniting fears about the AI boom",
-      "summary": "Article URL: https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom Comments URL: https://news.ycombinator.com/item?id=50770223 Points: 8 # Comments: 0",
-      "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+      "id": "0df850713d6a",
+      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+      "summary": "Article URL: https://github.com/google-deepmind/formal-papers Comments URL: https://news.ycombinator.com/item?id=50776430 Points: 3 # Comments: 0",
+      "url": "https://github.com/google-deepmind/formal-papers",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
@@ -653,7 +655,63 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-05T04:22:13.000Z"
+      "publishedAt": "2026-12-05T18:38:28.000Z"
+    },
+    {
+      "id": "0e4045451da8",
+      "title": "What to make of the panic over AI and cryptography",
+      "summary": "Article URL: https://a16zfrontier.substack.com/p/patch-the-planet Comments URL: https://news.ycombinator.com/item?id=50776233 Points: 1 # Comments: 0",
+      "url": "https://a16zfrontier.substack.com/p/patch-the-planet",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-05T18:20:17.000Z"
+    },
+    {
+      "id": "8934d5219c0a",
+      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder .",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-05T13:10:04.000Z"
+    },
+    {
+      "id": "c0fa0c6886e1",
+      "title": "OpenAI denies Martin Shkreli&#039;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli&#039;s unsuppo",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-05T10:50:03.000Z"
+    },
+    {
+      "id": "adf28df818fb",
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety re",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-05T10:12:38.000Z"
     },
     {
       "id": "129a4bc34819",
@@ -808,62 +866,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-10-02T04:01:31.000Z"
-    },
-    {
-      "id": "1f4a554892a3",
-      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-29T13:07:00.000Z"
-    },
-    {
-      "id": "31b1ab840744",
-      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
-      "summary": "",
-      "url": "https://huggingface.co/blog/evaleval-aisi",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-22T00:00:00.000Z"
-    },
-    {
-      "id": "1fc8f7f56947",
-      "title": "Give Your Coding Agents a Memory You Own",
-      "summary": "",
-      "url": "https://huggingface.co/blog/funes",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-03T00:00:00.000Z"
-    },
-    {
-      "id": "d8cccf393c50",
-      "title": "mattpocock / skills (Shell)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Skills for Real Engineers. Straight from my .agents directory.",
-      "url": "https://github.com/mattpocock/skills",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-05T06:59:04.000Z"
     }
   ]
 }
