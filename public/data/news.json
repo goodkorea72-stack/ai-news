@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T06:50:08.919Z",
-  "nextUpdate": "2026-12-06T18:00:00.000Z",
+  "generatedAt": "2026-12-06T20:11:16.373Z",
+  "nextUpdate": "2026-12-07T08:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 174,
+  "totalCollected": 152,
   "articleCount": 60,
   "articles": [
     {
@@ -18,22 +18,7 @@
         "open_source"
       ],
       "score": 21,
-      "publishedAt": "2026-12-06T06:50:07.000Z"
-    },
-    {
-      "id": "582ded79250b",
-      "title": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
-      "summary": "Article URL: https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md Comments URL: https://news.ycombinator.com/item?id=50780558 Points: 2 # Comments: 0",
-      "url": "https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "new_model"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-06T03:17:09.000Z"
+      "publishedAt": "2026-12-06T20:11:14.000Z"
     },
     {
       "id": "1c0bdc8c3bc5",
@@ -93,20 +78,6 @@
       ],
       "score": 6,
       "publishedAt": "2026-12-05T16:07:52.000Z"
-    },
-    {
-      "id": "46d3b5b4dd02",
-      "title": "OpenAI&#039;s latest AI models can now break into a complex simulated network without any human help",
-      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI&#039;s latest AI models can now break into a complex simulated netw",
-      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-05T10:29:04.000Z"
     },
     {
       "id": "099bcc0e0b2a",
@@ -179,6 +150,36 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
+      "id": "e06b3a420da6",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder .",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-06T14:01:43.000Z"
+    },
+    {
+      "id": "e3e2a4927165",
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trai",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-06T09:47:05.000Z"
+    },
+    {
       "id": "c9fec9a251c4",
       "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
       "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models",
@@ -192,21 +193,6 @@
       ],
       "score": 5,
       "publishedAt": "2026-12-05T20:04:56.000Z"
-    },
-    {
-      "id": "fd2aa9216520",
-      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-      "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder .",
-      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-05T13:32:45.000Z"
     },
     {
       "id": "6cec1232394d",
@@ -254,21 +240,6 @@
       "publishedAt": "2026-11-11T18:00:00.000Z"
     },
     {
-      "id": "55b0b0aa4419",
-      "title": "Infisical / infisical (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "url": "https://github.com/Infisical/infisical",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-06T06:50:07.000Z"
-    },
-    {
       "id": "a3bd25e9d33d",
       "title": "jundot / omlx (Python)",
       "summary": "GitHub 인기 오픈소스 프로젝트: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
@@ -281,13 +252,13 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-06T06:50:07.000Z"
+      "publishedAt": "2026-12-06T20:11:14.000Z"
     },
     {
-      "id": "47b8c0814701",
-      "title": "ggml-org / llama.cpp (C++)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: LLM inference in C/C++",
-      "url": "https://github.com/ggml-org/llama.cpp",
+      "id": "55b0b0aa4419",
+      "title": "Infisical / infisical (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -296,22 +267,21 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-06T06:50:07.000Z"
+      "publishedAt": "2026-12-06T20:11:14.000Z"
     },
     {
-      "id": "0f7e822ba1a4",
-      "title": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
-      "summary": "Article URL: https://github.com/fxsjy/AirMind Comments URL: https://news.ycombinator.com/item?id=50781561 Points: 2 # Comments: 0",
-      "url": "https://github.com/fxsjy/AirMind",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "36c4c309dffa",
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first ",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
-        "open_source",
-        "industry"
+        "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-06T06:42:00.000Z"
+      "publishedAt": "2026-12-06T09:57:43.000Z"
     },
     {
       "id": "67654894e618",
@@ -405,18 +375,18 @@
       "publishedAt": "2026-09-01T00:00:00.000Z"
     },
     {
-      "id": "d1f129c95c2c",
-      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink",
-      "summary": "Article URL: https://www.phoronix.com/news/Vino-Driver-Redacted-Back Comments URL: https://news.ycombinator.com/item?id=50781231 Points: 14 # Comments: 0",
-      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "1f05fc719933",
+      "title": "debpalash / VoiceStudio (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
       "category": [
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-06T05:23:21.000Z"
+      "publishedAt": "2026-12-06T20:11:14.000Z"
     },
     {
       "id": "ec306576a3ad",
@@ -632,20 +602,6 @@
       "publishedAt": "2026-08-25T11:39:24.000Z"
     },
     {
-      "id": "e28d0e3b4e16",
-      "title": "Alishahryar1 / free-claude-code (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-06T06:50:07.000Z"
-    },
-    {
       "id": "89db4a049c0d",
       "title": "ChromeDevTools / chrome-devtools-mcp (TypeScript)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Chrome DevTools for coding agents",
@@ -657,27 +613,13 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-06T06:50:07.000Z"
+      "publishedAt": "2026-12-06T20:11:14.000Z"
     },
     {
-      "id": "8934d5219c0a",
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-      "summary": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder .",
-      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-05T13:10:04.000Z"
-    },
-    {
-      "id": "c0fa0c6886e1",
-      "title": "OpenAI denies Martin Shkreli&#039;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli&#039;s unsuppo",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "id": "fad93ff7785c",
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won&#039;t pay until humans understand it",
+      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -685,21 +627,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-05T10:50:03.000Z"
-    },
-    {
-      "id": "adf28df818fb",
-      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety re",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-05T10:12:38.000Z"
+      "publishedAt": "2026-12-06T13:00:23.000Z"
     },
     {
       "id": "129a4bc34819",
@@ -868,6 +796,76 @@
       ],
       "score": 2,
       "publishedAt": "2026-09-29T13:07:00.000Z"
+    },
+    {
+      "id": "31b1ab840744",
+      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+      "summary": "",
+      "url": "https://huggingface.co/blog/evaleval-aisi",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "id": "1fc8f7f56947",
+      "title": "Give Your Coding Agents a Memory You Own",
+      "summary": "",
+      "url": "https://huggingface.co/blog/funes",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-03T00:00:00.000Z"
+    },
+    {
+      "id": "3d0a9ca0b62d",
+      "title": "Niko1221 / Strata (C++)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-06T20:11:14.000Z"
+    },
+    {
+      "id": "28ccce3a52a5",
+      "title": "RinDig / icm-architect (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-06T20:11:14.000Z"
+    },
+    {
+      "id": "b60380232928",
+      "title": "BitterSecurity / Decepticon (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-06T20:11:14.000Z"
     }
   ]
 }
