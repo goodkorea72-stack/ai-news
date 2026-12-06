@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:09:52.168Z",
-  "nextUpdate": "2026-12-06T08:00:00.000Z",
+  "generatedAt": "2026-12-06T06:50:08.919Z",
+  "nextUpdate": "2026-12-06T18:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
   "totalCollected": 174,
@@ -18,7 +18,22 @@
         "open_source"
       ],
       "score": 21,
-      "publishedAt": "2026-12-05T20:09:52.000Z"
+      "publishedAt": "2026-12-06T06:50:07.000Z"
+    },
+    {
+      "id": "582ded79250b",
+      "title": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
+      "summary": "Article URL: https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md Comments URL: https://news.ycombinator.com/item?id=50780558 Points: 2 # Comments: 0",
+      "url": "https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "new_model"
+      ],
+      "score": 7,
+      "publishedAt": "2026-12-06T03:17:09.000Z"
     },
     {
       "id": "1c0bdc8c3bc5",
@@ -251,7 +266,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-05T20:09:52.000Z"
+      "publishedAt": "2026-12-06T06:50:07.000Z"
     },
     {
       "id": "a3bd25e9d33d",
@@ -266,7 +281,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-05T20:09:52.000Z"
+      "publishedAt": "2026-12-06T06:50:07.000Z"
     },
     {
       "id": "47b8c0814701",
@@ -281,7 +296,22 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-05T20:09:52.000Z"
+      "publishedAt": "2026-12-06T06:50:07.000Z"
+    },
+    {
+      "id": "0f7e822ba1a4",
+      "title": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
+      "summary": "Article URL: https://github.com/fxsjy/AirMind Comments URL: https://news.ycombinator.com/item?id=50781561 Points: 2 # Comments: 0",
+      "url": "https://github.com/fxsjy/AirMind",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-06T06:42:00.000Z"
     },
     {
       "id": "67654894e618",
@@ -375,10 +405,10 @@
       "publishedAt": "2026-09-01T00:00:00.000Z"
     },
     {
-      "id": "53871fbe8a79",
-      "title": "LLM Serv on CPU-Only K8s:How Prefix-Affinity Routing Cut Time to First Token 15x",
-      "summary": "Article URL: https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706 Comments URL: https://news.ycombinator.com/item?id=50776236 Points: 1 # Comments: 0",
-      "url": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
+      "id": "d1f129c95c2c",
+      "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink",
+      "summary": "Article URL: https://www.phoronix.com/news/Vino-Driver-Redacted-Back Comments URL: https://news.ycombinator.com/item?id=50781231 Points: 14 # Comments: 0",
+      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
@@ -386,7 +416,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-05T18:20:25.000Z"
+      "publishedAt": "2026-12-06T05:23:21.000Z"
     },
     {
       "id": "ec306576a3ad",
@@ -613,7 +643,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-05T20:09:52.000Z"
+      "publishedAt": "2026-12-06T06:50:07.000Z"
     },
     {
       "id": "89db4a049c0d",
@@ -627,49 +657,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-05T20:09:52.000Z"
-    },
-    {
-      "id": "ac83036bdea5",
-      "title": "Bottoms-up OpenAI valuation model",
-      "summary": "Article URL: https://twitter.com/getcompoundai/status/2129269632733515838 Comments URL: https://news.ycombinator.com/item?id=50777102 Points: 1 # Comments: 0",
-      "url": "https://twitter.com/getcompoundai/status/2129269632733515838",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-05T19:44:58.000Z"
-    },
-    {
-      "id": "0df850713d6a",
-      "title": "Collection of AI-checked math and CS formalizations in Lean 4",
-      "summary": "Article URL: https://github.com/google-deepmind/formal-papers Comments URL: https://news.ycombinator.com/item?id=50776430 Points: 3 # Comments: 0",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-05T18:38:28.000Z"
-    },
-    {
-      "id": "0e4045451da8",
-      "title": "What to make of the panic over AI and cryptography",
-      "summary": "Article URL: https://a16zfrontier.substack.com/p/patch-the-planet Comments URL: https://news.ycombinator.com/item?id=50776233 Points: 1 # Comments: 0",
-      "url": "https://a16zfrontier.substack.com/p/patch-the-planet",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-05T18:20:17.000Z"
+      "publishedAt": "2026-12-06T06:50:07.000Z"
     },
     {
       "id": "8934d5219c0a",
@@ -866,6 +854,20 @@
       ],
       "score": 2,
       "publishedAt": "2026-10-02T04:01:31.000Z"
+    },
+    {
+      "id": "1f4a554892a3",
+      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-29T13:07:00.000Z"
     }
   ]
 }
