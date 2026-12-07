@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T20:11:16.373Z",
-  "nextUpdate": "2026-12-07T08:00:00.000Z",
+  "generatedAt": "2026-12-07T07:21:11.698Z",
+  "nextUpdate": "2026-12-07T19:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
   "totalCollected": 152,
@@ -18,7 +18,7 @@
         "open_source"
       ],
       "score": 21,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     },
     {
       "id": "1c0bdc8c3bc5",
@@ -252,7 +252,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     },
     {
       "id": "55b0b0aa4419",
@@ -267,7 +267,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     },
     {
       "id": "36c4c309dffa",
@@ -373,20 +373,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-09-01T00:00:00.000Z"
-    },
-    {
-      "id": "1f05fc719933",
-      "title": "debpalash / VoiceStudio (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
     },
     {
       "id": "ec306576a3ad",
@@ -613,7 +599,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     },
     {
       "id": "fad93ff7785c",
@@ -837,7 +823,21 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
+    },
+    {
+      "id": "f7a56f6e4770",
+      "title": "jesdga95 / basalt (C++)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Local inference engine optimized for NVIDIA Blackwell",
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     },
     {
       "id": "28ccce3a52a5",
@@ -851,7 +851,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     },
     {
       "id": "b60380232928",
@@ -865,7 +865,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-06T20:11:14.000Z"
+      "publishedAt": "2026-12-07T07:21:11.000Z"
     }
   ]
 }
