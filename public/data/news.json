@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T10:40:51.497Z",
-  "nextUpdate": "2026-12-09T22:00:00.000Z",
+  "generatedAt": "2026-12-10T02:43:04.817Z",
+  "nextUpdate": "2026-12-10T14:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 261,
+  "totalCollected": 252,
   "articleCount": 60,
   "articles": [
     {
@@ -18,7 +18,23 @@
         "open_source"
       ],
       "score": 21,
-      "publishedAt": "2026-12-09T10:40:51.000Z"
+      "publishedAt": "2026-12-10T02:42:55.000Z"
+    },
+    {
+      "id": "9077139b40b1",
+      "title": "langbot-app / LangBot (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "url": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 14,
+      "publishedAt": "2026-12-10T02:42:55.000Z"
     },
     {
       "id": "dc42ff698b3f",
@@ -35,6 +51,21 @@
       ],
       "score": 11,
       "publishedAt": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "id": "664e4dd67dbf",
+      "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+      "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder .",
+      "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 10,
+      "publishedAt": "2026-12-09T17:59:47.000Z"
     },
     {
       "id": "4be0a7d4f3e4",
@@ -144,19 +175,36 @@
       "publishedAt": "2026-10-15T00:00:00.000Z"
     },
     {
-      "id": "0afd034377a0",
-      "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
-      "summary": "",
-      "url": "https://huggingface.co/blog/train-multi-vector-encoder",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
+      "id": "a20cba4a897a",
+      "title": "mksglu / context-mode (JavaScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
       "category": [
-        "open_source",
+        "new_model",
         "industry"
       ],
-      "score": 7,
-      "publishedAt": "2026-08-26T00:00:00.000Z"
+      "score": 6,
+      "publishedAt": "2026-12-10T02:42:55.000Z"
+    },
+    {
+      "id": "283f9df73b58",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "open_source"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-09T23:56:27.000Z"
     },
     {
       "id": "7679f5417204",
@@ -334,21 +382,6 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
-      "id": "3c1e7a008192",
-      "title": "ruvnet / ruflo (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "url": "https://github.com/ruvnet/ruflo",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-09T10:40:51.000Z"
-    },
-    {
       "id": "e2c45bec21dc",
       "title": "magnitudedev / magnitude (Rust)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
@@ -361,7 +394,52 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-09T10:40:51.000Z"
+      "publishedAt": "2026-12-10T02:42:55.000Z"
+    },
+    {
+      "id": "3c1e7a008192",
+      "title": "ruvnet / ruflo (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "url": "https://github.com/ruvnet/ruflo",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-10T02:42:55.000Z"
+    },
+    {
+      "id": "ae802988fe88",
+      "title": "ethanplusai / sellbird (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "new_model"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-10T02:42:55.000Z"
+    },
+    {
+      "id": "98575972bc87",
+      "title": "OpenAI says its internal model&#039;s compute-driven jump unlocks \"exciting frontier capabilities\"",
+      "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\" The article OpenAI says its internal m",
+      "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-09T18:51:07.000Z"
     },
     {
       "id": "4a5faea927f9",
@@ -513,19 +591,47 @@
       "publishedAt": "2026-11-11T18:00:00.000Z"
     },
     {
-      "id": "c79441ae3cd3",
-      "title": "jackwener / OpenCLI (JavaScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "url": "https://github.com/jackwener/OpenCLI",
+      "id": "7fdd20e03c4e",
+      "title": "PurpleDoubleD / locally-uncensored (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
       "category": [
-        "new_model",
+        "open_source",
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-09T10:40:51.000Z"
+      "publishedAt": "2026-12-10T02:42:55.000Z"
+    },
+    {
+      "id": "da3e5e95d0b3",
+      "title": "OpenAI&#039;s ChatGPT text watermark is too unreliable for everyday use",
+      "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality. The article OpenAI&#039;s Cha",
+      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-09T20:27:00.000Z"
+    },
+    {
+      "id": "d0d176380bde",
+      "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+      "summary": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI ",
+      "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-09T19:14:55.000Z"
     },
     {
       "id": "da892e38aeac",
@@ -790,111 +896,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-07T23:57:32.000Z"
-    },
-    {
-      "id": "67654894e618",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-05T18:13:53.000Z"
-    },
-    {
-      "id": "95a555f99d3d",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "id": "9338cf3c4899",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-11-26T11:37:17.000Z"
-    },
-    {
-      "id": "53e015b7106a",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-11-24T16:00:00.000Z"
-    },
-    {
-      "id": "470cf1b70d07",
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "summary": "",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "d5e9b9a87420",
-      "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
-      "summary": "",
-      "url": "https://huggingface.co/blog/webgpu-kernels",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-09-01T00:00:00.000Z"
-    },
-    {
-      "id": "3b4293037990",
-      "title": "fluxcd / flux2 (Go)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "url": "https://github.com/fluxcd/flux2",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-09T10:40:51.000Z"
     }
   ]
 }
