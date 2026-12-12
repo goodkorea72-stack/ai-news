@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T05:37:01.066Z",
-  "nextUpdate": "2026-12-11T17:00:00.000Z",
+  "generatedAt": "2026-12-12T05:35:01.325Z",
+  "nextUpdate": "2026-12-12T17:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 152,
+  "totalCollected": 155,
   "articleCount": 60,
   "articles": [
     {
@@ -20,7 +20,22 @@
         "industry"
       ],
       "score": 14,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-12T05:34:47.000Z"
+    },
+    {
+      "id": "b6d9db97d1e0",
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall. The article OpenAI launches GPT-6.3 Astra with dire",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 9,
+      "publishedAt": "2026-12-11T20:45:53.000Z"
     },
     {
       "id": "6ba29d129f6f",
@@ -80,7 +95,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-12T05:34:47.000Z"
     },
     {
       "id": "283f9df73b58",
@@ -170,21 +185,6 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
-      "id": "e2c45bec21dc",
-      "title": "magnitudedev / magnitude (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
-    },
-    {
       "id": "3e784b8e38d4",
       "title": "koala73 / worldmonitor (TypeScript)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
@@ -197,7 +197,22 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-12T05:34:47.000Z"
+    },
+    {
+      "id": "2fc7653d9a42",
+      "title": "OpenAI&#039;s first usage figures show that a tiny slice of heavy users is driving AI&#039;s real resource load",
+      "summary": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI&#039;s first usage figures show that a tiny slice of heavy users is drivin",
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-11T16:19:10.000Z"
     },
     {
       "id": "6cec1232394d",
@@ -230,6 +245,36 @@
       "publishedAt": "2026-11-18T17:00:00.000Z"
     },
     {
+      "id": "f34b256c39e0",
+      "title": "KKKKhazix / khazix-skills (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-12T05:34:47.000Z"
+    },
+    {
+      "id": "75950a478224",
+      "title": "MervinPraison / PraisonAI (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-12T05:34:47.000Z"
+    },
+    {
       "id": "4560334f4135",
       "title": "zed-industries / gpui (Rust)",
       "summary": "GitHub 인기 오픈소스 프로젝트: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
@@ -242,22 +287,22 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-12T05:34:47.000Z"
     },
     {
-      "id": "7fdd20e03c4e",
-      "title": "PurpleDoubleD / locally-uncensored (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "2fb96bafa923",
+      "title": "Alibaba&#039;s Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba&#039",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-11T17:47:29.000Z"
     },
     {
       "id": "2511ccf6b516",
@@ -290,20 +335,6 @@
       "publishedAt": "2026-12-10T19:01:31.000Z"
     },
     {
-      "id": "fa9079b17db4",
-      "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
-      "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a rese",
-      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-10T16:40:59.000Z"
-    },
-    {
       "id": "1e31d830a6ff",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "summary": "",
@@ -317,50 +348,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-10T15:05:52.000Z"
-    },
-    {
-      "id": "07f386925c86",
-      "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
-      "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary. The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model appeared",
-      "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-10T12:46:43.000Z"
-    },
-    {
-      "id": "5c6d0e70cb96",
-      "title": "Anthropic&#039;s unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
-      "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying pr",
-      "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-10T09:27:12.000Z"
-    },
-    {
-      "id": "da3e5e95d0b3",
-      "title": "OpenAI&#039;s ChatGPT text watermark is too unreliable for everyday use",
-      "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality. The article OpenAI&#039;s Cha",
-      "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-09T20:27:00.000Z"
     },
     {
       "id": "c2757c215f83",
@@ -456,18 +443,19 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "052a7373062b",
-      "title": "elastic / elasticsearch (Java)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Free and Open Source, Distributed, RESTful Search Engine",
-      "url": "https://github.com/elastic/elasticsearch",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "cecd48aa95d9",
+      "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+      "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretraining for its next flagship model. The article Anthropic raises automated AI research risk to \"uncertain",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
-        "open_source"
+        "new_model",
+        "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-11T12:29:30.000Z"
     },
     {
       "id": "13cc889efeac",
@@ -482,21 +470,6 @@
       ],
       "score": 3,
       "publishedAt": "2026-12-10T19:15:09.000Z"
-    },
-    {
-      "id": "ba8bba55f725",
-      "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
-      "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robo",
-      "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-10T11:58:48.000Z"
     },
     {
       "id": "b28ff9d5ef58",
@@ -704,20 +677,6 @@
       "publishedAt": "2026-09-28T09:44:05.000Z"
     },
     {
-      "id": "cc2a6bf3277b",
-      "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
-      "summary": "",
-      "url": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-09-03T00:00:00.000Z"
-    },
-    {
       "id": "ebc0562524bd",
       "title": "hindsightai / hindsight (Python)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Hindsight: Agent Memory That Learns",
@@ -729,7 +688,38 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-11T05:37:01.000Z"
+      "publishedAt": "2026-12-12T05:34:47.000Z"
+    },
+    {
+      "id": "634b881b3597",
+      "title": "GPT-6.3 Astra",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-11T22:30:41.000Z"
+    },
+    {
+      "id": "9c1783ce84ea",
+      "title": "Nearly every scenario in Anthropic&#039;s new paper ends in an AI explosion by 2029",
+      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself. The article Nearly every scenario in Anthropic&#0",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-11T19:28:21.000Z"
     },
     {
       "id": "250e31252cdf",
@@ -890,6 +880,20 @@
       ],
       "score": 2,
       "publishedAt": "2026-11-17T17:00:00.000Z"
+    },
+    {
+      "id": "12960046aa40",
+      "title": "Build specialized multimodal models with LFM3",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-27T17:16:52.000Z"
     }
   ]
 }
