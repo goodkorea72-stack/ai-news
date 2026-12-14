@@ -1,27 +1,11 @@
 {
-  "generatedAt": "2026-12-13T04:09:00.495Z",
-  "nextUpdate": "2026-12-13T16:00:00.000Z",
+  "generatedAt": "2026-12-14T03:34:03.740Z",
+  "nextUpdate": "2026-12-14T15:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
   "totalCollected": 152,
   "articleCount": 60,
   "articles": [
-    {
-      "id": "9077139b40b1",
-      "title": "langbot-app / LangBot (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "url": "https://github.com/langbot-app/LangBot",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 14,
-      "publishedAt": "2026-12-13T04:09:00.000Z"
-    },
     {
       "id": "45b4a87002a3",
       "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
@@ -54,51 +38,6 @@
       "publishedAt": "2026-12-12T17:18:55.000Z"
     },
     {
-      "id": "b6d9db97d1e0",
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall. The article OpenAI launches GPT-6.3 Astra with dire",
-      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 9,
-      "publishedAt": "2026-12-11T20:45:53.000Z"
-    },
-    {
-      "id": "3809ca9304ee",
-      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appe",
-      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-12T11:58:53.000Z"
-    },
-    {
-      "id": "3129f867de74",
-      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November ta",
-      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-12T11:01:38.000Z"
-    },
-    {
       "id": "a0a3a9608043",
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
       "summary": "",
@@ -126,7 +65,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-13T04:09:00.000Z"
+      "publishedAt": "2026-12-14T03:33:52.000Z"
     },
     {
       "id": "283f9df73b58",
@@ -228,7 +167,37 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-13T04:09:00.000Z"
+      "publishedAt": "2026-12-14T03:33:52.000Z"
+    },
+    {
+      "id": "0b3eeba372c3",
+      "title": "Nvidia&#039;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia&#039;s Nanolize uses AI agents to rebuild bloated code",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-13T15:08:42.000Z"
+    },
+    {
+      "id": "a0cced9c31c8",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appear",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-13T14:35:39.000Z"
     },
     {
       "id": "5f9f2062f364",
@@ -276,10 +245,10 @@
       "publishedAt": "2026-11-18T17:00:00.000Z"
     },
     {
-      "id": "4560334f4135",
-      "title": "zed-industries / gpui (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "url": "https://github.com/zed-industries/gpui",
+      "id": "75950a478224",
+      "title": "MervinPraison / PraisonAI (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "url": "https://github.com/MervinPraison/PraisonAI",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -288,7 +257,36 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-13T04:09:00.000Z"
+      "publishedAt": "2026-12-14T03:33:52.000Z"
+    },
+    {
+      "id": "8f56a99d0b34",
+      "title": "People worry they&#039;ll forget how to think for themselves, Anthropic survey finds",
+      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they&#039;ll forget how to think for themselves, Anthropic survey finds appeared first on",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-13T19:15:52.000Z"
+    },
+    {
+      "id": "f8b5812f6efb",
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-13T13:22:12.000Z"
     },
     {
       "id": "09eb9bb933d8",
@@ -303,21 +301,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-12T18:41:18.000Z"
-    },
-    {
-      "id": "2fb96bafa923",
-      "title": "Alibaba&#039;s Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba&#039",
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-11T17:47:29.000Z"
     },
     {
       "id": "1e31d830a6ff",
@@ -426,6 +409,35 @@
       ],
       "score": 4,
       "publishedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "id": "d74a106a42e5",
+      "title": "abhinavxd / libredesk (Go)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-14T03:33:52.000Z"
+    },
+    {
+      "id": "7647b286fe59",
+      "title": "Math professor calls OpenAI&#039;s new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-13T11:22:52.000Z"
     },
     {
       "id": "13cc889efeac",
@@ -647,6 +659,23 @@
       "publishedAt": "2026-09-28T09:44:05.000Z"
     },
     {
+      "id": "c77822df1d22",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-13T22:16:51.000Z"
+    },
+    {
       "id": "634b881b3597",
       "title": "GPT-6.3 Astra",
       "summary": "",
@@ -662,20 +691,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-12-11T22:30:41.000Z"
-    },
-    {
-      "id": "9c1783ce84ea",
-      "title": "Nearly every scenario in Anthropic&#039;s new paper ends in an AI explosion by 2029",
-      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself. The article Nearly every scenario in Anthropic&#0",
-      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-11T19:28:21.000Z"
     },
     {
       "id": "250e31252cdf",
@@ -878,20 +893,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-10-02T04:01:31.000Z"
-    },
-    {
-      "id": "1f4a554892a3",
-      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-09-29T13:07:00.000Z"
     }
   ]
 }
