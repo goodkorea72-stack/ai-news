@@ -1,42 +1,11 @@
 {
-  "generatedAt": "2026-12-14T03:34:03.740Z",
-  "nextUpdate": "2026-12-14T15:00:00.000Z",
+  "generatedAt": "2026-12-15T09:52:00.239Z",
+  "nextUpdate": "2026-12-15T21:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 152,
+  "totalCollected": 153,
   "articleCount": 60,
   "articles": [
-    {
-      "id": "45b4a87002a3",
-      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spa",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 14,
-      "publishedAt": "2026-12-12T12:41:15.000Z"
-    },
-    {
-      "id": "b153494fba8f",
-      "title": "Britain&#039;s AI safety watchdog laid out its first playbook for frontier models",
-      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain&#039;s AI safety",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 9,
-      "publishedAt": "2026-12-12T17:18:55.000Z"
-    },
     {
       "id": "a0a3a9608043",
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
@@ -65,7 +34,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-14T03:33:52.000Z"
+      "publishedAt": "2026-12-15T09:52:00.000Z"
     },
     {
       "id": "283f9df73b58",
@@ -155,25 +124,40 @@
       "publishedAt": "2026-09-22T00:00:00.000Z"
     },
     {
-      "id": "3e784b8e38d4",
-      "title": "koala73 / worldmonitor (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "url": "https://github.com/koala73/worldmonitor",
+      "id": "4fa2746c2de0",
+      "title": "heygen-com / hyperframes (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
       "category": [
         "open_source",
+        "new_model"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-15T09:52:00.000Z"
+    },
+    {
+      "id": "301b8db6f4d5",
+      "title": "OpenAI is folding ChatGPT&#039;s \"Work\" agent mode into regular chat",
+      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The ",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-14T03:33:52.000Z"
+      "publishedAt": "2026-12-14T19:48:19.000Z"
     },
     {
-      "id": "0b3eeba372c3",
-      "title": "Nvidia&#039;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia&#039;s Nanolize uses AI agents to rebuild bloated code",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "id": "9db61ab8a691",
+      "title": "DeepSeek&#039;s V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek&#039;s V4.1-",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -182,37 +166,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-13T15:08:42.000Z"
-    },
-    {
-      "id": "a0cced9c31c8",
-      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appear",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-13T14:35:39.000Z"
-    },
-    {
-      "id": "5f9f2062f364",
-      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. Th",
-      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-12T12:20:45.000Z"
+      "publishedAt": "2026-12-14T16:07:19.000Z"
     },
     {
       "id": "6cec1232394d",
@@ -245,39 +199,10 @@
       "publishedAt": "2026-11-18T17:00:00.000Z"
     },
     {
-      "id": "75950a478224",
-      "title": "MervinPraison / PraisonAI (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-14T03:33:52.000Z"
-    },
-    {
-      "id": "8f56a99d0b34",
-      "title": "People worry they&#039;ll forget how to think for themselves, Anthropic survey finds",
-      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they&#039;ll forget how to think for themselves, Anthropic survey finds appeared first on",
-      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-13T19:15:52.000Z"
-    },
-    {
-      "id": "f8b5812f6efb",
-      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended",
-      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "id": "5c3a1b6fdc37",
+      "title": "Google&#039;s new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google&#039;s new Ge",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -286,13 +211,13 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-13T13:22:12.000Z"
+      "publishedAt": "2026-12-14T18:52:49.000Z"
     },
     {
-      "id": "09eb9bb933d8",
-      "title": "OpenAI details Codex&#039;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex&#039;s Persistent Mode for keeping GPT-6.3 A",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "id": "9272d8879809",
+      "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+      "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from ",
+      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -300,7 +225,7 @@
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-12T18:41:18.000Z"
+      "publishedAt": "2026-12-14T15:19:57.000Z"
     },
     {
       "id": "1e31d830a6ff",
@@ -333,23 +258,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-07T23:57:32.000Z"
-    },
-    {
-      "id": "67654894e618",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-05T18:13:53.000Z"
     },
     {
       "id": "95a555f99d3d",
@@ -422,13 +330,28 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-14T03:33:52.000Z"
+      "publishedAt": "2026-12-15T09:52:00.000Z"
     },
     {
-      "id": "7647b286fe59",
-      "title": "Math professor calls OpenAI&#039;s new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math",
-      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "id": "90dd1f741776",
+      "title": "openai / openai-cookbook (Jupyter Notebook)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-15T09:52:00.000Z"
+    },
+    {
+      "id": "58564dfe58d5",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -437,7 +360,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-13T11:22:52.000Z"
+      "publishedAt": "2026-12-14T20:08:32.000Z"
     },
     {
       "id": "13cc889efeac",
@@ -657,6 +580,48 @@
       ],
       "score": 3,
       "publishedAt": "2026-09-28T09:44:05.000Z"
+    },
+    {
+      "id": "08efc0e5b5a9",
+      "title": "openai / skills (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Skills Catalog for Codex",
+      "url": "https://github.com/openai/skills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-15T09:52:00.000Z"
+    },
+    {
+      "id": "e28d0e3b4e16",
+      "title": "Alishahryar1 / free-claude-code (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-15T09:52:00.000Z"
+    },
+    {
+      "id": "31a83a66bed6",
+      "title": "How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory",
+      "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
+      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-14T14:25:40.000Z"
     },
     {
       "id": "c77822df1d22",
@@ -893,6 +858,34 @@
       ],
       "score": 2,
       "publishedAt": "2026-10-02T04:01:31.000Z"
+    },
+    {
+      "id": "1f4a554892a3",
+      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-29T13:07:00.000Z"
+    },
+    {
+      "id": "31b1ab840744",
+      "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+      "summary": "",
+      "url": "https://huggingface.co/blog/evaleval-aisi",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-22T00:00:00.000Z"
     }
   ]
 }
