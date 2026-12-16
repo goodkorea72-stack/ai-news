@@ -1,11 +1,40 @@
 {
-  "generatedAt": "2026-12-15T09:52:00.239Z",
-  "nextUpdate": "2026-12-15T21:00:00.000Z",
+  "generatedAt": "2026-12-16T05:46:00.576Z",
+  "nextUpdate": "2026-12-16T17:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 153,
+  "totalCollected": 151,
   "articleCount": 60,
   "articles": [
+    {
+      "id": "d3c9f2bc6870",
+      "title": "Deepseek&#039;s newest model beat rivals on hacking performance and price",
+      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on safety grounds. The article Deepseek&#039;s newest model beat rivals on hacking performance and price appeared first on T",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "new_model"
+      ],
+      "score": 15,
+      "publishedAt": "2026-12-15T18:47:30.000Z"
+    },
+    {
+      "id": "2962e87b6dba",
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 8,
+      "publishedAt": "2026-12-15T13:13:57.000Z"
+    },
     {
       "id": "a0a3a9608043",
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
@@ -34,7 +63,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-15T09:52:00.000Z"
+      "publishedAt": "2026-12-16T05:45:47.000Z"
     },
     {
       "id": "283f9df73b58",
@@ -136,88 +165,13 @@
         "new_model"
       ],
       "score": 5,
-      "publishedAt": "2026-12-15T09:52:00.000Z"
+      "publishedAt": "2026-12-16T05:45:47.000Z"
     },
     {
-      "id": "301b8db6f4d5",
-      "title": "OpenAI is folding ChatGPT&#039;s \"Work\" agent mode into regular chat",
-      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The ",
-      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-14T19:48:19.000Z"
-    },
-    {
-      "id": "9db61ab8a691",
-      "title": "DeepSeek&#039;s V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-      "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek&#039;s V4.1-",
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-14T16:07:19.000Z"
-    },
-    {
-      "id": "6cec1232394d",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-11-19T18:00:00.000Z"
-    },
-    {
-      "id": "9587a56d2553",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-11-18T17:00:00.000Z"
-    },
-    {
-      "id": "5c3a1b6fdc37",
-      "title": "Google&#039;s new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google&#039;s new Ge",
-      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-14T18:52:49.000Z"
-    },
-    {
-      "id": "9272d8879809",
-      "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
-      "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from ",
-      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+      "id": "a989d3b30bb1",
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a day after OpenAI's Skydive. The article Google opens background Computer Use to free Gemini Mac users appeared first on",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -225,7 +179,21 @@
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-14T15:19:57.000Z"
+      "publishedAt": "2026-12-15T19:20:13.000Z"
+    },
+    {
+      "id": "b56bed3fc2bf",
+      "title": "Claude&#039;s new widgets hint at a future where you prompt your own phone OS",
+      "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude&#039;s new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
+      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-15T12:11:59.000Z"
     },
     {
       "id": "1e31d830a6ff",
@@ -319,39 +287,10 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "d74a106a42e5",
-      "title": "abhinavxd / libredesk (Go)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-15T09:52:00.000Z"
-    },
-    {
-      "id": "90dd1f741776",
-      "title": "openai / openai-cookbook (Jupyter Notebook)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Examples and guides for using the OpenAI API",
-      "url": "https://github.com/openai/openai-cookbook",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-15T09:52:00.000Z"
-    },
-    {
-      "id": "58564dfe58d5",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "id": "5aec96176c5b",
+      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to t",
+      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -360,21 +299,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-14T20:08:32.000Z"
-    },
-    {
-      "id": "13cc889efeac",
-      "title": "The Open Data Behind Nemotron Models",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-10T19:15:09.000Z"
+      "publishedAt": "2026-12-15T19:27:47.000Z"
     },
     {
       "id": "b28ff9d5ef58",
@@ -582,10 +507,10 @@
       "publishedAt": "2026-09-28T09:44:05.000Z"
     },
     {
-      "id": "08efc0e5b5a9",
-      "title": "openai / skills (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Skills Catalog for Codex",
-      "url": "https://github.com/openai/skills",
+      "id": "41538fbca734",
+      "title": "openai / plugins (JavaScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: OpenAI Plugins",
+      "url": "https://github.com/openai/plugins",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -593,27 +518,27 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-15T09:52:00.000Z"
+      "publishedAt": "2026-12-16T05:45:47.000Z"
     },
     {
-      "id": "e28d0e3b4e16",
-      "title": "Alishahryar1 / free-claude-code (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "4808751125f7",
+      "title": "Anthropic rejects UK Parliament&#039;s second request for unredacted AI safety report",
+      "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament&#039;s second request for unredacted AI saf",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-15T09:52:00.000Z"
+      "publishedAt": "2026-12-15T19:56:35.000Z"
     },
     {
-      "id": "31a83a66bed6",
-      "title": "How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory",
-      "summary": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta&#039;s secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
-      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+      "id": "fe8eaef5af10",
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared first on The Decoder .",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -621,7 +546,35 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-14T14:25:40.000Z"
+      "publishedAt": "2026-12-15T17:31:38.000Z"
+    },
+    {
+      "id": "ccdb63c0a00c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-15T17:30:00.000Z"
+    },
+    {
+      "id": "2e199465d5a5",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-15T15:00:00.000Z"
     },
     {
       "id": "c77822df1d22",
@@ -790,34 +743,6 @@
       "publishedAt": "2026-11-23T00:00:00.000Z"
     },
     {
-      "id": "6085dacbd78e",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-19T17:00:00.000Z"
-    },
-    {
-      "id": "aa4ccbea84a2",
-      "title": "Put Gemini to work for you",
-      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-11-17T17:00:00.000Z"
-    },
-    {
       "id": "12960046aa40",
       "title": "Build specialized multimodal models with LFM3",
       "summary": "",
@@ -886,6 +811,79 @@
       ],
       "score": 2,
       "publishedAt": "2026-09-22T00:00:00.000Z"
+    },
+    {
+      "id": "b60380232928",
+      "title": "BitterSecurity / Decepticon (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-16T05:45:47.000Z"
+    },
+    {
+      "id": "9771a3302f34",
+      "title": "NousResearch / hermes-agent (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-16T05:45:47.000Z"
+    },
+    {
+      "id": "b543c31678ad",
+      "title": "obra / superpowers (Shell)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-16T05:45:47.000Z"
+    },
+    {
+      "id": "d8cccf393c50",
+      "title": "mattpocock / skills (Shell)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-16T05:45:47.000Z"
+    },
+    {
+      "id": "23fadfdfe8b2",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T23:54:07.000Z"
     }
   ]
 }
