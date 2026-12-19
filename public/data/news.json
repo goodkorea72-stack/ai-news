@@ -1,11 +1,25 @@
 {
-  "generatedAt": "2026-12-18T17:34:16.083Z",
-  "nextUpdate": "2026-12-19T05:00:00.000Z",
+  "generatedAt": "2026-12-19T04:38:35.992Z",
+  "nextUpdate": "2026-12-19T16:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 243,
+  "totalCollected": 273,
   "articleCount": 60,
   "articles": [
+    {
+      "id": "1322c36dc2ef",
+      "title": "Mistral's Open-Weight Strategy: How Open Source Makes Money",
+      "summary": "Article URL: https://penchan.co/en/market/ai/mistral/open-source-strategy/ Comments URL: https://news.ycombinator.com/item?id=50959772 Points: 2 # Comments: 0",
+      "url": "https://penchan.co/en/market/ai/mistral/open-source-strategy/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 12,
+      "publishedAt": "2026-12-19T00:38:51.000Z"
+    },
     {
       "id": "1994ecebe717",
       "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
@@ -21,6 +35,37 @@
       ],
       "score": 12,
       "publishedAt": "2026-12-18T05:00:00.000Z"
+    },
+    {
+      "id": "7a8dde40d4ce",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, an",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 11,
+      "publishedAt": "2026-12-18T11:49:29.000Z"
+    },
+    {
+      "id": "e10b003bc365",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 10,
+      "publishedAt": "2026-12-18T18:34:29.000Z"
     },
     {
       "id": "87f91f96f38c",
@@ -98,6 +143,49 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "id": "7a59b839aee2",
+      "title": "FerrisLM – Run a local LLM in the browser (open source)",
+      "summary": "Article URL: https://dmnk.co/ferrislm/app/ Comments URL: https://news.ycombinator.com/item?id=50960392 Points: 2 # Comments: 0",
+      "url": "https://dmnk.co/ferrislm/app/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-19T01:57:31.000Z"
+    },
+    {
+      "id": "e83e66b8ad11",
+      "title": "Free email sending for open source projects",
+      "summary": "Article URL: https://loops.so/open-source Comments URL: https://news.ycombinator.com/item?id=50960107 Points: 2 # Comments: 1",
+      "url": "https://loops.so/open-source",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-19T01:17:46.000Z"
+    },
+    {
+      "id": "2a2a19d13d76",
+      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-18T10:39:24.000Z"
     },
     {
       "id": "1ab9b838632b",
@@ -247,6 +335,36 @@
       "publishedAt": "2026-10-29T00:00:00.000Z"
     },
     {
+      "id": "ff8e71459e92",
+      "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
+      "summary": "Hello HN. I for one am embracing the end of SaaS. I've always thought Splitwise's paid plan was completely unreasonable and I think no one should have to pay for a service as simple as splitting expenses. Agents are eating all software, and they deserve to have first-party, native support. AgentSplit is a fork of Spliit, with the server rewritten with Bun and Postgres. It is built to be agent-firs",
+      "url": "https://agentsplit.net",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-19T00:59:00.000Z"
+    },
+    {
+      "id": "48008b0847db",
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app st",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-18T10:03:32.000Z"
+    },
+    {
       "id": "122549bd9ff0",
       "title": "Reliable Activation Steering under Sampling",
       "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare fail",
@@ -392,7 +510,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-18T17:34:07.000Z"
+      "publishedAt": "2026-12-19T04:38:33.000Z"
     },
     {
       "id": "79f1e4ce3147",
@@ -407,7 +525,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-18T17:34:07.000Z"
+      "publishedAt": "2026-12-19T04:38:33.000Z"
     },
     {
       "id": "78b3fc29f7ec",
@@ -422,7 +540,22 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-18T17:34:07.000Z"
+      "publishedAt": "2026-12-19T04:38:33.000Z"
+    },
+    {
+      "id": "03580403987f",
+      "title": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+      "summary": "Article URL: https://github.com/tirai-ai/ronce Comments URL: https://news.ycombinator.com/item?id=50959499 Points: 1 # Comments: 0",
+      "url": "https://github.com/tirai-ai/ronce",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-19T00:12:35.000Z"
     },
     {
       "id": "4eb3d52020ca",
@@ -701,7 +834,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-18T17:34:07.000Z"
+      "publishedAt": "2026-12-19T04:38:33.000Z"
     },
     {
       "id": "368963ab598f",
@@ -715,179 +848,51 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-18T17:34:07.000Z"
+      "publishedAt": "2026-12-19T04:38:33.000Z"
     },
     {
-      "id": "0c79755563d1",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can b",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "32c1a53bddc4",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizin",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "da8e18ecd347",
-      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
-      "summary": "arXiv:2612.27668v1 Announce Type: new Abstract: As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was achieved. This report describes a 13-stage, protocol-driven methodology that applies established systems-engineering, verification-and-validation and experimental controls to AI-built",
-      "url": "https://arxiv.org/abs/2612.27668",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "305d39472b74",
-      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
-      "summary": "arXiv:2612.27839v1 Announce Type: new Abstract: Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improvi",
-      "url": "https://arxiv.org/abs/2612.27839",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "dd48906f8314",
-      "title": "Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability",
-      "summary": "arXiv:2612.27948v1 Announce Type: new Abstract: We evaluate post-incident rules for coding agents on three layers (compliance, transfer, judge reliability), a framework synthesised after two preregistered studies (OSF 5grnt, bc5fd), not itself preregistered. Four rules, each from a logged agent mistake in one software project, yielded twelve tasks: per rule, the incident task and two held-out inci",
-      "url": "https://arxiv.org/abs/2612.27948",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "ed69acd180e1",
-      "title": "Forging Obstacles into Reasoning via Guided Exploration",
-      "summary": "arXiv:2612.27975v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) loses its learning signal on all-incorrect groups be- cause every attempt receives the same reward. Yet 89.1% of the failed prefixes we audited contain enough mathematical progress to identify a concrete intermediate subproblem. Building on this finding, we propose FORGE (Forging Obstacles into Reasoning via ",
-      "url": "https://arxiv.org/abs/2612.27975",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "f5bad574a42b",
+      "title": "Ask HN: How can one help improve open models?",
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 61 # Comments: 25",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
+      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
-      "id": "45d96fa155a4",
-      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
-      "summary": "arXiv:2612.28044v1 Announce Type: new Abstract: As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness o",
-      "url": "https://arxiv.org/abs/2612.28044",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "270337dc43c7",
+      "title": "Open Source NBA App",
+      "summary": "Article URL: https://github.com/ryanmogauro/6man Comments URL: https://news.ycombinator.com/item?id=50959162 Points: 3 # Comments: 1",
+      "url": "https://github.com/ryanmogauro/6man",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
       "category": [
-        "industry"
+        "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
+      "publishedAt": "2026-12-18T23:43:55.000Z"
     },
     {
-      "id": "5c97749283e8",
-      "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
-      "summary": "arXiv:2612.28117v1 Announce Type: new Abstract: Despite significant advances in reasoning capabilities, large language models (LLMs) still struggle to reason over heterogeneous multi-source telemetry streams and integrate diagnostic evidence across long temporal horizons in root cause analysis (RCA). Consequently, LLMs often lack the reliable reasoning processes necessary for accurate failure diag",
-      "url": "https://arxiv.org/abs/2612.28117",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "922ecbdeb8c7",
-      "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
-      "summary": "arXiv:2612.28321v1 Announce Type: new Abstract: Identifying promising investment targets from regional enterprise databases is difficult: company features are multi-source, incomplete, and too numerous for exhaustive manual review. We present SmartInvest, a practical enterprise investment discovery and analysis system. SmartInvest builds profiles from registration, innovation, recruitment, risk, n",
-      "url": "https://arxiv.org/abs/2612.28321",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "a614b8d4ebac",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decod",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "1071b6fad5a1",
-      "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
-      "summary": "arXiv:2612.28357v1 Announce Type: new Abstract: Step-level collaborative reasoning aims to improve the accuracy--cost trade-off by allowing a weak model to generate most reasoning steps while selectively invoking a stronger model. Existing approaches primarily determine \\emph{when} to invoke the strong model and typically rely on direct step regeneration, an intervention mode termed \\textsc{Takeov",
-      "url": "https://arxiv.org/abs/2612.28357",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "749483a765c7",
-      "title": "RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation",
-      "summary": "arXiv:2612.28436v1 Announce Type: new Abstract: Generating register-transfer-level (RTL) code requires more than syntactic correctness: circuits must preserve their interfaces and satisfy width and signedness, reset, cycle-level timing, protocol, and storage semantics. EDA-grounded agents use simulation, synthesis, and formal feedback to repair RTL, but reliability also depends on workflows that d",
-      "url": "https://arxiv.org/abs/2612.28436",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
-    },
-    {
-      "id": "969ac96e4eb8",
-      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
-      "summary": "arXiv:2612.28509v1 Announce Type: new Abstract: Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on ",
-      "url": "https://arxiv.org/abs/2612.28509",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-18T05:00:00.000Z"
+      "publishedAt": "2026-12-18T17:43:37.000Z"
     }
   ]
 }
