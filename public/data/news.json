@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T16:48:27.227Z",
-  "nextUpdate": "2026-12-20T04:00:00.000Z",
+  "generatedAt": "2026-12-20T04:27:26.864Z",
+  "nextUpdate": "2026-12-20T16:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 174,
+  "totalCollected": 154,
   "articleCount": 60,
   "articles": [
     {
@@ -79,7 +79,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "c2c9112f6ea6",
@@ -181,7 +181,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "c81f68bcecc6",
@@ -211,7 +211,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "78b3fc29f7ec",
@@ -226,7 +226,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "1caf59f04efb",
@@ -241,7 +241,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "6ae6cd0695e7",
@@ -256,22 +256,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
-    },
-    {
-      "id": "cf87aabe4288",
-      "title": "Once again, the open-source community does what Nvidia won't",
-      "summary": "Article URL: https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration Comments URL: https://news.ycombinator.com/item?id=50966896 Points: 2 # Comments: 0",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-19T16:41:16.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "f0d765651374",
@@ -332,33 +317,19 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "47e95bf8c298",
-      "title": "Show HN: Pieria – Open-source museum art for any screen, no subscription",
-      "summary": "Demo: https://demo.pieria.org Video: https://www.youtube.com/watch?v=ps1z6XsLLRI This started several months ago when I was researching digital art frames. I found a lot of paywalled proprietary junk, often expecting a monthly fee to display what was basically public domain artwork. So I built Pieria. - Works with any screen, including e-ink. Did a ton of testing with an e-ink spectra 6 13.3\" to g",
-      "url": "https://github.com/pieria-art/Pieria",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-19T16:36:29.000Z"
-    },
-    {
-      "id": "9ab32d9cb53c",
-      "title": "Show HN: Tasklings: turn a CC/Codex session that went well into a reusable agent",
-      "summary": "My feeling lately has been that I enjoy using terminal interfaces (Claude Code, Codex, Pi, etc...) as my gateway into doing anything with LLMs over all other tooling. To this effect I also have been putting together a spreadsheet where each cell can be a terminal session ( https://github.com/sshah03/recalc ). In the case of tasklings I really just wanted two things: 1) If I manually steer somethin",
-      "url": "https://github.com/sshah03/tasklings",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "755ca7e319af",
+      "title": "OpenAI&#039;s AI agents took on more research decisions while humans lost track",
+      "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI&#039;s AI agents took on more research decisions while huma",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-19T16:27:02.000Z"
+      "publishedAt": "2026-12-19T18:46:58.000Z"
     },
     {
       "id": "58564dfe58d5",
@@ -587,7 +558,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "400ecc7ff25e",
@@ -601,35 +572,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
-    },
-    {
-      "id": "b286c27f20b8",
-      "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
-      "summary": "Article URL: https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development Comments URL: https://news.ycombinator.com/item?id=50966830 Points: 2 # Comments: 0",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-19T16:35:38.000Z"
-    },
-    {
-      "id": "9b6443a2d1fc",
-      "title": "Zero-Dependency Python Verifier for MCP, Know-Your-Agent and EU CRA SBoM",
-      "summary": "Article URL: https://github.com/David-Porto-Baraldes/Viveka_Web Comments URL: https://news.ycombinator.com/item?id=50966681 Points: 1 # Comments: 0",
-      "url": "https://github.com/David-Porto-Baraldes/Viveka_Web",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-19T16:21:35.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "db6481e2f132",
@@ -845,7 +788,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
       "id": "fc222640f113",
@@ -859,21 +802,83 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-19T16:48:27.000Z"
+      "publishedAt": "2026-12-20T04:27:26.000Z"
     },
     {
-      "id": "762972185992",
-      "title": "Turning Emacs into a Lisp Machine for AI Agents (LispM)",
-      "summary": "Article URL: https://www.reddit.com/r/emacs/comments/1ynw60s/turning_emacs_into_a_lisp_machine_for_ai_agents/ Comments URL: https://news.ycombinator.com/item?id=50966849 Points: 1 # Comments: 0",
-      "url": "https://www.reddit.com/r/emacs/comments/1ynw60s/turning_emacs_into_a_lisp_machine_for_ai_agents/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "b5b797192597",
+      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-19T16:37:28.000Z"
+      "publishedAt": "2026-12-19T12:41:16.000Z"
+    },
+    {
+      "id": "e373f6eb672f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "02eedafab6b3",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "23fadfdfe8b2",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T23:54:07.000Z"
+    },
+    {
+      "id": "e79f74907d36",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T22:58:14.000Z"
     }
   ]
 }
