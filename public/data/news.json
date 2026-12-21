@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T17:04:02.902Z",
-  "nextUpdate": "2026-12-21T05:00:00.000Z",
+  "generatedAt": "2026-12-21T04:53:44.485Z",
+  "nextUpdate": "2026-12-21T16:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 174,
+  "totalCollected": 153,
   "articleCount": 60,
   "articles": [
     {
@@ -21,22 +21,6 @@
       ],
       "score": 9,
       "publishedAt": "2026-12-20T13:58:05.000Z"
-    },
-    {
-      "id": "49b43e1a8874",
-      "title": "Ask HN: How should AI be developed?",
-      "summary": "Since Anthropic's recent announcement, there has been so much protest and noise against their decisions yet I have not really seen anyone actually arguing _for_ a method of developing AI responsibly. Some people are completely against AI, some people are against Anthropic (but not OpenAI?), some against the non-open source AI (curious how people solve the accelerated bad actors problem), for regul",
-      "url": "https://news.ycombinator.com/item?id=50978187",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 8,
-      "publishedAt": "2026-12-20T15:55:50.000Z"
     },
     {
       "id": "43380f33e4c6",
@@ -81,7 +65,7 @@
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "f4371b72042e",
@@ -168,7 +152,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "d05dcee8f56b",
@@ -228,7 +212,7 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -286,21 +270,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
-    },
-    {
-      "id": "f2627b5fb912",
-      "title": "ZigZagBoi1 / V14.00-v14.23-Research (Assembly)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "1f05fc719933",
@@ -314,7 +284,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "7e18ca611ec2",
@@ -329,20 +299,6 @@
       ],
       "score": 3,
       "publishedAt": "2026-12-20T16:38:16.000Z"
-    },
-    {
-      "id": "ed58a5817930",
-      "title": "Origami Studio, Meta's tool for building prototypes, has been open-sourced",
-      "summary": "Article URL: https://origami.design/ Comments URL: https://news.ycombinator.com/item?id=50977643 Points: 1 # Comments: 0",
-      "url": "https://origami.design/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-20T15:06:52.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -527,7 +483,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "a9a488342d15",
@@ -541,7 +497,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "813ba8f1b345",
@@ -555,35 +511,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
-    },
-    {
-      "id": "2dcfa8813ac2",
-      "title": "Anthropic employee: I'd need to see the exact methods for your [ ] model work",
-      "summary": "Article URL: https://twitter.com/yossi_dahan_/status/2134393303441576034 Comments URL: https://news.ycombinator.com/item?id=50978326 Points: 8 # Comments: 7",
-      "url": "https://twitter.com/yossi_dahan_/status/2134393303441576034",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-20T16:08:27.000Z"
-    },
-    {
-      "id": "ed00ebe79a2c",
-      "title": "Thanks, Anthropic (On concentration of power by AI companies)",
-      "summary": "Article URL: https://timkellogg1.substack.com/p/thanks-anthropic Comments URL: https://news.ycombinator.com/item?id=50978312 Points: 2 # Comments: 0",
-      "url": "https://timkellogg1.substack.com/p/thanks-anthropic",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-20T16:07:09.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "00c477ccfe4b",
@@ -827,7 +755,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "d497fcbb3426",
@@ -841,7 +769,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-20T17:04:02.000Z"
+      "publishedAt": "2026-12-21T04:53:30.000Z"
     },
     {
       "id": "bc413ede05db",
@@ -858,18 +786,97 @@
       "publishedAt": "2026-12-20T15:54:23.000Z"
     },
     {
-      "id": "d85433179f12",
-      "title": "Bob - 3D modeling, lighting and rendering engine for AI agents. One 1.11 MB file",
-      "summary": "Article URL: https://github.com/Bndrwe/bob Comments URL: https://news.ycombinator.com/item?id=50978105 Points: 1 # Comments: 0",
-      "url": "https://github.com/Bndrwe/bob",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "4d47e8f55c6f",
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads until March 31 at the earliest. The article Meta turns your Muse AI chats into per",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-20T15:48:08.000Z"
+      "publishedAt": "2026-12-20T13:38:00.000Z"
+    },
+    {
+      "id": "e373f6eb672f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "02eedafab6b3",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "23fadfdfe8b2",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T23:54:07.000Z"
+    },
+    {
+      "id": "e79f74907d36",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T22:58:14.000Z"
+    },
+    {
+      "id": "d66410dbd1a0",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T22:50:58.000Z"
     }
   ]
 }
