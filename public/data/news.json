@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T05:31:22.232Z",
-  "nextUpdate": "2026-12-23T17:00:00.000Z",
+  "generatedAt": "2026-12-23T18:52:11.748Z",
+  "nextUpdate": "2026-12-24T06:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 160,
+  "totalCollected": 179,
   "articleCount": 60,
   "articles": [
     {
@@ -24,21 +24,6 @@
       "publishedAt": "2026-12-21T23:47:39.000Z"
     },
     {
-      "id": "bd43f47abc12",
-      "title": "How to prompt Claude Opus 5.6 according to Anthropic&#039;s new guide",
-      "summary": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic&#039;s new guide appe",
-      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-22T11:47:55.000Z"
-    },
-    {
       "id": "a0a3a9608043",
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
       "summary": "",
@@ -52,21 +37,6 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
-      "id": "6a27d862a20d",
-      "title": "sickn33 / agentic-awesome-skills (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
     },
     {
       "id": "c9a8c37fd08a",
@@ -167,7 +137,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "8586835aa6c8",
@@ -182,7 +152,22 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
+    },
+    {
+      "id": "38cd686e60d7",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-23T15:45:06.000Z"
     },
     {
       "id": "6a5f4234ea70",
@@ -227,7 +212,35 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
+    },
+    {
+      "id": "7ab85ea4ad69",
+      "title": "Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
+      "summary": "Article URL: https://github.com/guigulaoshi/catbox Comments URL: https://news.ycombinator.com/item?id=51026523 Points: 2 # Comments: 0",
+      "url": "https://github.com/guigulaoshi/catbox",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-23T18:02:10.000Z"
+    },
+    {
+      "id": "a831747993a8",
+      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: ",
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-23T08:35:56.000Z"
     },
     {
       "id": "48265dd677c9",
@@ -243,20 +256,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-22T19:28:55.000Z"
-    },
-    {
-      "id": "45fddce3fd93",
-      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny sa",
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-22T09:40:04.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -314,7 +313,7 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "8ee613430723",
@@ -329,7 +328,51 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
+    },
+    {
+      "id": "49996313df3f",
+      "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
+      "summary": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event. On top of t",
+      "url": "https://singularityrecord.com",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-23T17:11:26.000Z"
+    },
+    {
+      "id": "602959099a7b",
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsi",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-23T12:10:16.000Z"
+    },
+    {
+      "id": "b4bc68049d62",
+      "title": "Anthropic&#039;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthr",
+      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-23T11:25:58.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -514,7 +557,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "a9a488342d15",
@@ -528,7 +571,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "db9d897373d8",
@@ -546,20 +589,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-12-22T23:53:09.000Z"
-    },
-    {
-      "id": "028600db632a",
-      "title": "Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-      "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot&#039;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The ",
-      "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-22T14:12:59.000Z"
     },
     {
       "id": "d4038325c5e4",
@@ -772,7 +801,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "96c18f974986",
@@ -786,7 +815,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "fc222640f113",
@@ -800,7 +829,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "d497fcbb3426",
@@ -814,7 +843,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
       "id": "fb6105566fd5",
@@ -828,49 +857,21 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T05:31:22.000Z"
+      "publishedAt": "2026-12-23T18:52:11.000Z"
     },
     {
-      "id": "a31c8bc57819",
-      "title": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The ar",
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "5e38ec548883",
+      "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
+      "summary": "I am a knowledgeworker, I spend my days between emails, Team, spreadsheets (creating, editing, adding data), word documents, reading .pdf(s), ERP, SaaS (downloading files/data). I do use ChatGPT and Clause chatbots, and they are great. I also do some coding but not much yet. And I am not that good with CLI. I hear so much about agents, according to my LinkedIn feed everyone is using Agents but me.",
+      "url": "https://news.ycombinator.com/item?id=51026774",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-22T08:32:23.000Z"
-    },
-    {
-      "id": "7487d14d70d9",
-      "title": "Your Meta Muse AI agent can now talk directly to your friends&#039; agents to sort out plans",
-      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agen",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-22T08:25:09.000Z"
-    },
-    {
-      "id": "add869dbb366",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-21T17:08:49.000Z"
+      "publishedAt": "2026-12-23T18:21:29.000Z"
     }
   ]
 }
