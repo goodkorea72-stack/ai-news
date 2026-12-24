@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-24T05:36:08.060Z",
-  "nextUpdate": "2026-12-24T17:00:00.000Z",
+  "generatedAt": "2026-12-24T18:31:42.849Z",
+  "nextUpdate": "2026-12-25T06:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 163,
+  "totalCollected": 158,
   "articleCount": 60,
   "articles": [
+    {
+      "id": "c481a094b51a",
+      "title": "BerriAI / litellm (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "url": "https://github.com/BerriAI/litellm",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 10,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
     {
       "id": "2336e71328f9",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -39,10 +55,10 @@
       "publishedAt": "2026-10-15T00:00:00.000Z"
     },
     {
-      "id": "c9a8c37fd08a",
-      "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router&#039;s firmware with almost no human help",
-      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 ",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "id": "8c0b63663074",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requi",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -50,7 +66,7 @@
         "new_model"
       ],
       "score": 6,
-      "publishedAt": "2026-12-22T19:11:10.000Z"
+      "publishedAt": "2026-12-24T11:23:16.000Z"
     },
     {
       "id": "f4371b72042e",
@@ -125,51 +141,6 @@
       "publishedAt": "2026-10-29T00:00:00.000Z"
     },
     {
-      "id": "a4b60e63e881",
-      "title": "mlflow / mlflow (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "url": "https://github.com/mlflow/mlflow",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
-    },
-    {
-      "id": "9ce6c1be2fd4",
-      "title": "vllm-project / vllm (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "url": "https://github.com/vllm-project/vllm",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
-    },
-    {
-      "id": "99a879e66e59",
-      "title": "appwrite / appwrite (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "url": "https://github.com/appwrite/appwrite",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
-    },
-    {
       "id": "8586835aa6c8",
       "title": "alibaba / open-code-review (Go)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
@@ -182,7 +153,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
+      "publishedAt": "2026-12-24T18:31:41.000Z"
     },
     {
       "id": "38cd686e60d7",
@@ -200,21 +171,6 @@
       "publishedAt": "2026-12-23T15:45:06.000Z"
     },
     {
-      "id": "6a5f4234ea70",
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that",
-      "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-22T14:47:18.000Z"
-    },
-    {
       "id": "c81f68bcecc6",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "summary": "",
@@ -230,10 +186,39 @@
       "publishedAt": "2026-12-17T17:52:43.000Z"
     },
     {
-      "id": "a831747993a8",
-      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
-      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: ",
-      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "id": "a759673bf140",
+      "title": "stablyai / orca (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "url": "https://github.com/stablyai/orca",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "79f1e4ce3147",
+      "title": "fastrepl / anarlog (Rust)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "70f5b7d77555",
+      "title": "How Claude Code&#039;s creator Boris Cherny changed the way he works with his own tool",
+      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code&#039;s creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder .",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -241,22 +226,21 @@
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-23T08:35:56.000Z"
+      "publishedAt": "2026-12-24T15:01:33.000Z"
     },
     {
-      "id": "48265dd677c9",
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared ",
-      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "id": "b46ed7fed6d3",
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it \"Leanslop.\" The dispute shows how the race between Anthropic and OpenA",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
       "category": [
-        "new_model",
-        "industry"
+        "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-22T19:28:55.000Z"
+      "publishedAt": "2026-12-24T09:45:30.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -303,20 +287,6 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "5f39b4d1088a",
-      "title": "keycloak / keycloak (Java)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open Source Identity and Access Management For Modern Applications and Services",
-      "url": "https://github.com/keycloak/keycloak",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
-    },
-    {
       "id": "84575acf4d67",
       "title": "kalil0321 / reverse-api-engineer (Python)",
       "summary": "GitHub 인기 오픈소스 프로젝트: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
@@ -329,7 +299,51 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "5cb69e9b2fe9",
+      "title": "f / prompts.chat (MDX)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "e5a03accdd1e",
+      "title": "anthropics / skills (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Public repository for Agent Skills",
+      "url": "https://github.com/anthropics/skills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "37c281e79a01",
+      "title": "Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google&#039;s latest AI model for cyber defense appeared first on The De",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-24T11:46:27.000Z"
     },
     {
       "id": "75af2c0ee010",
@@ -359,21 +373,6 @@
       ],
       "score": 3,
       "publishedAt": "2026-12-23T12:10:16.000Z"
-    },
-    {
-      "id": "b4bc68049d62",
-      "title": "Anthropic&#039;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthr",
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-23T11:25:58.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -547,6 +546,20 @@
       "publishedAt": "2026-09-28T09:44:05.000Z"
     },
     {
+      "id": "a29fcf665710",
+      "title": "google-gemini / demolab (JavaScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
       "id": "5e3ab11f92f5",
       "title": "earendil-works / pi (TypeScript)",
       "summary": "GitHub 인기 오픈소스 프로젝트: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
@@ -558,7 +571,49 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "e74f175eac99",
+      "title": "pingdotgg / t3code (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "556b98690645",
+      "title": "anthropics / sandbox-runtime (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
+      "id": "237697e1af8d",
+      "title": "OpenAI is pushing for a federal agency to oversee the world&#039;s most powerful AI",
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee th",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-24T09:55:58.000Z"
     },
     {
       "id": "db9d897373d8",
@@ -777,6 +832,20 @@
       "publishedAt": "2026-09-29T13:07:00.000Z"
     },
     {
+      "id": "96c18f974986",
+      "title": "google / skills (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Agent Skills for Google products and technologies",
+      "url": "https://github.com/google/skills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-24T18:31:41.000Z"
+    },
+    {
       "id": "367537266e70",
       "title": "NVIDIA / NOCA (Python)",
       "summary": "GitHub 인기 오픈소스 프로젝트: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
@@ -788,7 +857,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-24T05:36:08.000Z"
+      "publishedAt": "2026-12-24T18:31:41.000Z"
     },
     {
       "id": "0e9dcf361c55",
@@ -803,76 +872,6 @@
       ],
       "score": 1,
       "publishedAt": "2026-12-23T15:06:09.000Z"
-    },
-    {
-      "id": "add869dbb366",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-21T17:08:49.000Z"
-    },
-    {
-      "id": "e373f6eb672f",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "id": "02eedafab6b3",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "931b70896278",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "id": "754908cf5b5f",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-10T16:00:00.000Z"
     }
   ]
 }
