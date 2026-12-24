@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T18:52:11.748Z",
-  "nextUpdate": "2026-12-24T06:00:00.000Z",
+  "generatedAt": "2026-12-24T05:36:08.060Z",
+  "nextUpdate": "2026-12-24T17:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 179,
+  "totalCollected": 163,
   "articleCount": 60,
   "articles": [
     {
@@ -125,10 +125,10 @@
       "publishedAt": "2026-10-29T00:00:00.000Z"
     },
     {
-      "id": "aec42ff2314f",
-      "title": "deepseek-ai / 3FS (C++)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "url": "https://github.com/deepseek-ai/3FS",
+      "id": "a4b60e63e881",
+      "title": "mlflow / mlflow (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "url": "https://github.com/mlflow/mlflow",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -137,7 +137,37 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-24T05:36:08.000Z"
+    },
+    {
+      "id": "9ce6c1be2fd4",
+      "title": "vllm-project / vllm (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "url": "https://github.com/vllm-project/vllm",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-24T05:36:08.000Z"
+    },
+    {
+      "id": "99a879e66e59",
+      "title": "appwrite / appwrite (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "url": "https://github.com/appwrite/appwrite",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-24T05:36:08.000Z"
     },
     {
       "id": "8586835aa6c8",
@@ -152,7 +182,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-24T05:36:08.000Z"
     },
     {
       "id": "38cd686e60d7",
@@ -198,35 +228,6 @@
       ],
       "score": 5,
       "publishedAt": "2026-12-17T17:52:43.000Z"
-    },
-    {
-      "id": "79f1e4ce3147",
-      "title": "fastrepl / anarlog (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "url": "https://github.com/fastrepl/anarlog",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
-    },
-    {
-      "id": "7ab85ea4ad69",
-      "title": "Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)",
-      "summary": "Article URL: https://github.com/guigulaoshi/catbox Comments URL: https://news.ycombinator.com/item?id=51026523 Points: 2 # Comments: 0",
-      "url": "https://github.com/guigulaoshi/catbox",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-23T18:02:10.000Z"
     },
     {
       "id": "a831747993a8",
@@ -302,10 +303,10 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "ef92ce7970b4",
-      "title": "openhackai / OpenHack (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: The #1 Open Source Pentest Harness",
-      "url": "https://github.com/openhackai/OpenHack",
+      "id": "5f39b4d1088a",
+      "title": "keycloak / keycloak (Java)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Open Source Identity and Access Management For Modern Applications and Services",
+      "url": "https://github.com/keycloak/keycloak",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -313,13 +314,13 @@
         "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-24T05:36:08.000Z"
     },
     {
-      "id": "8ee613430723",
-      "title": "MengTo / Skills (HTML)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "url": "https://github.com/MengTo/Skills",
+      "id": "84575acf4d67",
+      "title": "kalil0321 / reverse-api-engineer (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -328,22 +329,22 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-24T05:36:08.000Z"
     },
     {
-      "id": "49996313df3f",
-      "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
-      "summary": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thing is AI, what type of event it is, sub type and severity and if it is a duplicate event. On top of t",
-      "url": "https://singularityrecord.com",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "75af2c0ee010",
+      "title": "Anthropic&#039;s \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" ",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-23T17:11:26.000Z"
+      "publishedAt": "2026-12-23T20:23:10.000Z"
     },
     {
       "id": "602959099a7b",
@@ -557,21 +558,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
-    },
-    {
-      "id": "a9a488342d15",
-      "title": "Leonxlnx / cinetic (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Cinematic launch films and motion design from code, directed by your coding agent.",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-24T05:36:08.000Z"
     },
     {
       "id": "db9d897373d8",
@@ -801,77 +788,91 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-24T05:36:08.000Z"
     },
     {
-      "id": "96c18f974986",
-      "title": "google / skills (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Agent Skills for Google products and technologies",
-      "url": "https://github.com/google/skills",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "0e9dcf361c55",
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on ",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-23T15:06:09.000Z"
     },
     {
-      "id": "fc222640f113",
-      "title": "HKUDS / Vibe-Trading (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: \"Vibe-Trading: Your Personal Trading Agent\"",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "add869dbb366",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-21T17:08:49.000Z"
     },
     {
-      "id": "d497fcbb3426",
-      "title": "1jehuang / jcode (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "url": "https://github.com/1jehuang/jcode",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "e373f6eb672f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-18T16:00:00.000Z"
     },
     {
-      "id": "fb6105566fd5",
-      "title": "Jakubantalik / transitions.dev (HTML)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "02eedafab6b3",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T18:52:11.000Z"
+      "publishedAt": "2026-12-17T00:00:00.000Z"
     },
     {
-      "id": "5e38ec548883",
-      "title": "Ask HN: AI \"agents\" (not chatbots) for regular office work (not coding)",
-      "summary": "I am a knowledgeworker, I spend my days between emails, Team, spreadsheets (creating, editing, adding data), word documents, reading .pdf(s), ERP, SaaS (downloading files/data). I do use ChatGPT and Clause chatbots, and they are great. I also do some coding but not much yet. And I am not that good with CLI. I hear so much about agents, according to my LinkedIn feed everyone is using Agents but me.",
-      "url": "https://news.ycombinator.com/item?id=51026774",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "931b70896278",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-23T18:21:29.000Z"
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "id": "754908cf5b5f",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-10T16:00:00.000Z"
     }
   ]
 }
