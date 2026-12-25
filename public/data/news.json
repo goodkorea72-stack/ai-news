@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T05:23:32.526Z",
-  "nextUpdate": "2026-12-25T17:00:00.000Z",
+  "generatedAt": "2026-12-25T18:33:11.543Z",
+  "nextUpdate": "2026-12-26T06:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 258,
+  "totalCollected": 254,
   "articleCount": 60,
   "articles": [
     {
@@ -36,7 +36,7 @@
         "industry"
       ],
       "score": 10,
-      "publishedAt": "2026-12-25T05:23:31.000Z"
+      "publishedAt": "2026-12-25T18:32:57.000Z"
     },
     {
       "id": "0fb0c9a97dcf",
@@ -131,6 +131,37 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "id": "324121b2e015",
+      "title": "ccch1mneyyy / dsh-Go (Dart)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-25T18:32:57.000Z"
+    },
+    {
+      "id": "4e812a8dc60e",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds ap",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-25T08:00:10.000Z"
     },
     {
       "id": "8fd15b631104",
@@ -321,7 +352,22 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-25T05:23:31.000Z"
+      "publishedAt": "2026-12-25T18:32:57.000Z"
+    },
+    {
+      "id": "a4b60e63e881",
+      "title": "mlflow / mlflow (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "url": "https://github.com/mlflow/mlflow",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-25T18:32:57.000Z"
     },
     {
       "id": "742b52d09cb8",
@@ -518,21 +564,6 @@
       "publishedAt": "2026-12-25T05:00:00.000Z"
     },
     {
-      "id": "38cd686e60d7",
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI",
-      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-23T15:45:06.000Z"
-    },
-    {
       "id": "c81f68bcecc6",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "summary": "",
@@ -546,35 +577,6 @@
       ],
       "score": 5,
       "publishedAt": "2026-12-17T17:52:43.000Z"
-    },
-    {
-      "id": "a759673bf140",
-      "title": "stablyai / orca (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "url": "https://github.com/stablyai/orca",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-25T05:23:31.000Z"
-    },
-    {
-      "id": "79f1e4ce3147",
-      "title": "fastrepl / anarlog (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "url": "https://github.com/fastrepl/anarlog",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-25T05:23:31.000Z"
     },
     {
       "id": "3570db3b8a13",
@@ -896,7 +898,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-25T05:23:31.000Z"
+      "publishedAt": "2026-12-25T18:32:57.000Z"
     }
   ]
 }
