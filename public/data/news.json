@@ -1,88 +1,56 @@
 {
-  "generatedAt": "2026-12-26T17:32:26.383Z",
-  "nextUpdate": "2026-12-27T05:00:00.000Z",
+  "generatedAt": "2026-12-27T05:06:07.219Z",
+  "nextUpdate": "2026-12-27T17:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 265,
+  "totalCollected": 155,
   "articleCount": 60,
   "articles": [
     {
-      "id": "bd897a144845",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "1dce673077cd",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on ",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
         "new_model",
         "industry"
       ],
       "score": 11,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-26T08:12:33.000Z"
     },
     {
-      "id": "3dba879bd101",
-      "title": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
-      "summary": "arXiv:2612.40254v1 Announce Type: new Abstract: Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[\\tau]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we sho",
-      "url": "https://arxiv.org/abs/2612.40254",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 10,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "0b2a973ca052",
-      "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
-      "summary": "arXiv:2612.40781v1 Announce Type: new Abstract: Large language model (LLM) agents have shown strong potential in automated game creation. However, existing methods mostly rely on prompt-driven multi-agent pipelines with frozen visual perception and fixed review orders, or static policies trained only before deployment. On an unseen game, even frontier coding loops struggle to locate brief visual b",
-      "url": "https://arxiv.org/abs/2612.40781",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "65685a1589c2",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI&#039;s Skydive for computer use",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenA",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
         "new_model",
         "industry"
       ],
-      "score": 10,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "score": 11,
+      "publishedAt": "2026-12-25T19:35:47.000Z"
     },
     {
-      "id": "305602b20925",
-      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
-      "summary": "arXiv:2612.40984v1 Announce Type: new Abstract: Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) p",
-      "url": "https://arxiv.org/abs/2612.40984",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "a7fd51284925",
+      "title": "Don&#039;t push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you'",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 10,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "baf0aabbf98f",
-      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
-      "summary": "arXiv:2612.40487v1 Announce Type: new Abstract: An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct de",
-      "url": "https://arxiv.org/abs/2612.40487",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
+        "new_model"
       ],
       "score": 8,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-26T13:36:24.000Z"
     },
     {
       "id": "2336e71328f9",
@@ -102,65 +70,34 @@
       "publishedAt": "2026-12-21T23:47:39.000Z"
     },
     {
-      "id": "2e5ace33df63",
-      "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
-      "summary": "Article URL: https://quesma.com/blog/gguf-backdoor/ Comments URL: https://news.ycombinator.com/item?id=51063052 Points: 4 # Comments: 0",
-      "url": "https://quesma.com/blog/gguf-backdoor/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "782d19e29e52",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
         "industry"
       ],
       "score": 7,
-      "publishedAt": "2026-12-26T16:30:32.000Z"
+      "publishedAt": "2026-12-26T09:48:43.000Z"
     },
     {
-      "id": "0c59fb8ddebe",
-      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-      "summary": "arXiv:2612.40074v1 Announce Type: new Abstract: Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals an",
-      "url": "https://arxiv.org/abs/2612.40074",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "2a80d32f00a2",
-      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "summary": "arXiv:2612.40796v1 Announce Type: new Abstract: While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physi",
-      "url": "https://arxiv.org/abs/2612.40796",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "c1dbc90d5aec",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on Th",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 7,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "8f4796ded6b6",
-      "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
-      "summary": "arXiv:2612.40912v1 Announce Type: new Abstract: Diffusion policies are promising for cooperative multi-agent reinforcement learning (MARL) because they can represent multimodal joint action distributions. However, existing methods supervise only the final executed action, leaving intermediate denoising steps unguided. This causes poor coordination when agents execute their denoising processes inde",
-      "url": "https://arxiv.org/abs/2612.40912",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-26T09:34:32.000Z"
     },
     {
       "id": "a0a3a9608043",
@@ -178,93 +115,20 @@
       "publishedAt": "2026-10-15T00:00:00.000Z"
     },
     {
-      "id": "671c33716467",
-      "title": "Isosofia: Sofia, Bulgaria, drawn in isometric style by a fine-tuned Qwen model",
-      "summary": "Article URL: https://isosofia.com/ Comments URL: https://news.ycombinator.com/item?id=51063360 Points: 1 # Comments: 0",
-      "url": "https://isosofia.com/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-26T16:50:21.000Z"
-    },
-    {
-      "id": "2190fc6483d4",
-      "title": "Agentic AI in Project Management",
-      "summary": "arXiv:2612.40131v1 Announce Type: new Abstract: The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product ",
-      "url": "https://arxiv.org/abs/2612.40131",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "cf43aa7de6a0",
+      "title": "Researchers strip 97% of neurons from Alibaba&#039;s Qwen model and find its reasoning core still intact",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them loc",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "5a1ded0998ff",
-      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
-      "summary": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three ",
-      "url": "https://arxiv.org/abs/2612.40152",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
         "new_model",
         "industry"
       ],
       "score": 6,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "5d292ffdeb47",
-      "title": "An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability",
-      "summary": "arXiv:2612.40568v1 Announce Type: new Abstract: Episodic high-recharge events are critical for replenishing karst aquifers in semi-arid regions, but data-driven models often perform poorly for these events because they are rare and underrepresented in training data. We present the first application of conditional Denoising Diffusion Probabilistic Models (DDPM) for tabular hydrologic data augmentat",
-      "url": "https://arxiv.org/abs/2612.40568",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "d61d0dd1dc28",
-      "title": "Authorization-Preserving Context for AI Agents",
-      "summary": "arXiv:2612.40743v1 Announce Type: new Abstract: Long-horizon AI agents assemble provider requests from instructions, tool results, summaries, checkpoints, and handoffs. Source authentication alone cannot prevent the final request from becoming incomplete, role-elevated, cross-scope, stale, or detached from a later effect. We present a request-complete protocol for authorization-preserving context ",
-      "url": "https://arxiv.org/abs/2612.40743",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "a4965d181b06",
-      "title": "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling",
-      "summary": "arXiv:2612.41046v1 Announce Type: new Abstract: Few-step diffusion sampling sharpens the tension between ODE and SDE dynamics. At low numbers of function evaluations (NFE), ODE and SDE samplers can reach different quality--coverage operating points, and added stochasticity need not increase Recall. The challenge is therefore not simply whether stochasticity should be added, but which driver proper",
-      "url": "https://arxiv.org/abs/2612.41046",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-26T08:00:06.000Z"
     },
     {
       "id": "f4371b72042e",
@@ -351,7 +215,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-26T17:32:16.000Z"
+      "publishedAt": "2026-12-27T05:06:06.000Z"
     },
     {
       "id": "15078a941c52",
@@ -366,127 +230,22 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-26T17:32:16.000Z"
+      "publishedAt": "2026-12-27T05:06:06.000Z"
     },
     {
-      "id": "8607a03c45d8",
-      "title": "Show HN: Hench, a crew of AI bots working with you",
-      "summary": "Grok bot had a problem. I couldn't do much after I hit my usage limit. I created my own agent, with a mac mini I already own as the server. I created Hench, a crew of little guys working alongside you, with you, for you. It can work while you are gone, it can work from multiple devices. With Hench, I code a lot with Claude code. Instead of having to SSH into my Mac Mini to run Claude, I use Hench ",
-      "url": "http://github.com/carbongotfound/hench",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "9e8f9dc3a090",
+      "title": "Anthropic&#039;s internal \"Model 7\" can solve complex problems without showing its work",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic&#039;s internal \"Model 7\" can solv",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-26T16:38:12.000Z"
-    },
-    {
-      "id": "f8a48facf0eb",
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a traini",
-      "url": "https://arxiv.org/abs/2612.39857",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "c43e12000932",
-      "title": "Inference-Time Attention Manipulation",
-      "summary": "arXiv:2612.39943v1 Announce Type: new Abstract: Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of ",
-      "url": "https://arxiv.org/abs/2612.39943",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "2d50f2b2402c",
-      "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
-      "summary": "arXiv:2612.40172v1 Announce Type: new Abstract: Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations",
-      "url": "https://arxiv.org/abs/2612.40172",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "21050e51a458",
-      "title": "Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?",
-      "summary": "arXiv:2612.40478v1 Announce Type: new Abstract: For a large language model, the source of uncertainty determines the appropriate response. An ambiguous prompt calls for a clarifying question, whereas missing knowledge calls for retrieval or abstention. In autoregressive generation, the model decides one token at a time. During a single generation we therefore observe only the distribution over the",
-      "url": "https://arxiv.org/abs/2612.40478",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "e0f74692b850",
-      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-      "summary": "arXiv:2612.40565v1 Announce Type: new Abstract: Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or operate as single-agent VLM systems with no mechanism for inter-agent collaboration. We present MAC-Nav, a training-free multi-agent collaborative navigation",
-      "url": "https://arxiv.org/abs/2612.40565",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "3875055fec58",
-      "title": "CCV: Compositional Consensus Verification for Multimodal Geometry Reasoning",
-      "summary": "arXiv:2612.40941v1 Announce Type: new Abstract: Multimodal geometry reasoning requires models to jointly perceive diagrams and perform symbolic derivations. Test-time verification methods such as majority voting assume voter errors are roughly independent, but in geometry this assumption breaks down: all candidates perceive the same diagram, so perceptual biases cascade into correlated errors that",
-      "url": "https://arxiv.org/abs/2612.40941",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "e4bd0f7f32e7",
-      "title": "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making",
-      "summary": "arXiv:2612.41022v1 Announce Type: new Abstract: TypeSafe's System-1 model, Jev, matches frontier large language models (LLMs) on System-1 decision tasks at much lower cost and latency. We study LLM2Jev -- how to adapt a pretrained LLM on labeled tasks into a single-pass Jev model to maximize typed decision quality without autoregressive decoding. Since an LLM's accuracy often relies on autoregress",
-      "url": "https://arxiv.org/abs/2612.41022",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-26T19:10:36.000Z"
     },
     {
       "id": "c81f68bcecc6",
@@ -515,7 +274,7 @@
         "new_model"
       ],
       "score": 4,
-      "publishedAt": "2026-12-26T17:32:16.000Z"
+      "publishedAt": "2026-12-27T05:06:06.000Z"
     },
     {
       "id": "c88840b65065",
@@ -530,226 +289,22 @@
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-26T17:32:16.000Z"
+      "publishedAt": "2026-12-27T05:06:06.000Z"
     },
     {
-      "id": "cd6d8a56a6a1",
-      "title": "Show HN: Every Sign Counts: Teaching AI to Recognize Indian Sign Language",
-      "summary": "Hello all, We have been working on collecting a large dataset for Indian Sign Language. It differs from existing works in that the signs are co-articulated, meaning they reflect signing as it happens naturally in everyday signing. We have released datasets as well as some baselines.The hope is that if someone is working on ISL, they can measure how well their automatic translation works on us. Lon",
-      "url": "https://vrroom.github.io/everysigncounts/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "66e036db46af",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "open_source",
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-26T17:28:13.000Z"
-    },
-    {
-      "id": "671eb7e24f5e",
-      "title": "Zerostack, the lightweight coding agent supports OpenAI subscriptions",
-      "summary": "Article URL: https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8 Comments URL: https://news.ycombinator.com/item?id=51063590 Points: 1 # Comments: 0",
-      "url": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.8",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T17:06:04.000Z"
-    },
-    {
-      "id": "4f462e5c0b7a",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 123 # Comments: 85",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T15:29:30.000Z"
-    },
-    {
-      "id": "be6e89a5a2d1",
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an execu",
-      "url": "https://arxiv.org/abs/2612.39907",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "9d97680297fa",
-      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
-      "summary": "arXiv:2612.40235v1 Announce Type: new Abstract: Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a",
-      "url": "https://arxiv.org/abs/2612.40235",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "69d0f43a602d",
-      "title": "Fast Touch Processing via Tactile Token Pruning",
-      "summary": "arXiv:2612.40345v1 Announce Type: new Abstract: Vision Transformers (ViTs) are increasingly used for processing touch. A standard ViT processes an image as a sequence of patch tokens; however, not every patch contains useful tactile information. This motivates our work: can we accelerate ViTs by pruning uninformative tokens? To this end, we propose Tactile Token Pruning (TTP) for tactile ViTs. By ",
-      "url": "https://arxiv.org/abs/2612.40345",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "5466b39c9999",
-      "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
-      "summary": "arXiv:2612.40391v1 Announce Type: new Abstract: Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or exper",
-      "url": "https://arxiv.org/abs/2612.40391",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "3af1e79e6c4f",
-      "title": "KVSteer: Configuration-Aware Mixed-Precision KV Cache Allocation for Sparse MoE Models",
-      "summary": "arXiv:2612.40477v1 Announce Type: new Abstract: Cross-layer mixed-precision quantization redistributes a fixed key-value (KV) cache budget across layers to mitigate performance losses from low-bit compression. Most existing methods prioritize layers by local reconstruction error or static estimates of layer sensitivity. In sparse mixture-of-experts (MoE) models, we find that layer groups with larg",
-      "url": "https://arxiv.org/abs/2612.40477",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "d2004ea9f6ff",
-      "title": "Do LLMs Transfer Structural Knowledge? Probing Structural Inference as a Cognitive Capability in LLMs",
-      "summary": "arXiv:2612.40670v1 Announce Type: new Abstract: Structural knowledge refers to relational patterns that capture an underlying organization beyond the specific entities and contexts in which those relations occur. While recent studies have examined cognitive biases and reasoning behaviors in large language models (LLMs), whether LLMs can infer such structures from natural language and transfer them",
-      "url": "https://arxiv.org/abs/2612.40670",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "9562f1225e05",
-      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-      "summary": "arXiv:2612.40749v1 Announce Type: new Abstract: On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the u",
-      "url": "https://arxiv.org/abs/2612.40749",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "6caf038ef928",
-      "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
-      "summary": "arXiv:2612.40763v1 Announce Type: new Abstract: The evolution of LLM-based agents is essential, as it enables sustained improvement in their problem-solving abilities. Prior work has focused on leveraging training data derived either from an agent's own behavior, such as refining decision sequences, or from stronger external agents, including expert or teacher models, to improve performance on age",
-      "url": "https://arxiv.org/abs/2612.40763",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "b4df19f1b37d",
-      "title": "The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect",
-      "summary": "arXiv:2612.40776v1 Announce Type: new Abstract: Benchmarks for language-model agents on enterprise data are hand-written, saturate quickly, and do not state which errors they can detect. We argue that this capability is fixed by the ontology an evaluation is built from, and formulate the ontology bound: an evaluation detects only the agent errors its ontology can describe. Evalogy, an open instrum",
-      "url": "https://arxiv.org/abs/2612.40776",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "1b3df7270748",
-      "title": "Rewriting the Attack Surface: How Query Rewriting Amplifies Knowledge Extraction in Retrieval-Augmented Agents",
-      "summary": "arXiv:2612.40789v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) is increasingly used by generative AI agents to access external information before taking actions or producing responses. In these workflows, query rewriting is commonly used to improve retrieval by reformulating user queries, thereby affecting what information is retrieved and included in the agent's context. Thi",
-      "url": "https://arxiv.org/abs/2612.40789",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "b14db4291816",
-      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
-      "summary": "arXiv:2612.40869v1 Announce Type: new Abstract: Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably ha",
-      "url": "https://arxiv.org/abs/2612.40869",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
-    },
-    {
-      "id": "c901a6448e15",
-      "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
-      "summary": "arXiv:2612.41017v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded",
-      "url": "https://arxiv.org/abs/2612.41017",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-26T09:34:13.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -808,92 +363,523 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-26T17:32:16.000Z"
+      "publishedAt": "2026-12-27T05:06:06.000Z"
     },
     {
-      "id": "6585cd4c3fb9",
-      "title": "Open Source Alternative to Simulink HDL Coder for FPGAs",
-      "summary": "Article URL: https://flowhdl.org/ Comments URL: https://news.ycombinator.com/item?id=51063252 Points: 1 # Comments: 1",
-      "url": "https://flowhdl.org/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-26T16:42:59.000Z"
-    },
-    {
-      "id": "3ce224d9dcc9",
-      "title": "Safe Automated Research",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. Th",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "5bdce9ea77e4",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
       "category": [
         "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-09T22:30:00.000Z"
     },
     {
-      "id": "68d5a24f385b",
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, par",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "696949ab2402",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-12-09T00:00:00.000Z"
     },
     {
-      "id": "fefe56a3d522",
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by present",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "ec306576a3ad",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "369d94f6a910",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-30T15:10:01.000Z"
+    },
+    {
+      "id": "4b03280dd98b",
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+      "summary": "",
+      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-11-18T19:54:56.000Z"
     },
     {
-      "id": "67814ce0fe4f",
-      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
-      "summary": "arXiv:2612.40053v1 Announce Type: new Abstract: We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrates how models balance safety and helpfulness. Models behave similarly on clearly harmless and clearly",
-      "url": "https://arxiv.org/abs/2612.40053",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "4b1452634da2",
+      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-12T19:07:35.000Z"
+    },
+    {
+      "id": "acaa69765fb0",
+      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/3d-lora-finetuning",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "id": "5d1206337ba1",
+      "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+      "summary": "",
+      "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "id": "69baf8beffa3",
+      "title": "Decision Models in Hugging Face",
+      "summary": "",
+      "url": "https://huggingface.co/blog/decision",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "id": "2584746fd777",
+      "title": "Transformers Model Integration Contracts",
+      "summary": "",
+      "url": "https://huggingface.co/blog/transformers-mic",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "21910bde8801",
+      "title": "Granite Switch 4.1.1 — Update models like you update software",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-10-29T13:37:07.000Z"
+    },
+    {
+      "id": "858945812f14",
+      "title": "Holo4: powering generalist computer-use agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/Hcompany/holo4",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "new_model",
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "publishedAt": "2026-09-28T09:44:05.000Z"
     },
     {
-      "id": "c1c405de40af",
-      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
-      "summary": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each)",
-      "url": "https://arxiv.org/abs/2612.40075",
-      "source": "arXiv cs.AI",
-      "sourceId": "arxiv",
-      "icon": "📄",
+      "id": "a29fcf665710",
+      "title": "google-gemini / demolab (JavaScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-27T05:06:06.000Z"
+    },
+    {
+      "id": "a7022d1f2c27",
+      "title": "sergebulaev / linkedin-skills (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-27T05:06:06.000Z"
+    },
+    {
+      "id": "064dcc049278",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-26T05:10:47.000Z"
+    },
+    {
+      "id": "db9d897373d8",
+      "title": "llm-anthropic 0.32",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-22T23:53:09.000Z"
+    },
+    {
+      "id": "d4038325c5e4",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "id": "db6481e2f132",
+      "title": "llm-openai-via-codex 0.1a1",
+      "summary": "",
+      "url": {
+        "@_href": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+        "@_rel": "alternate"
+      },
+      "source": "Simon Willison",
+      "sourceId": "simonwillison",
+      "icon": "🧪",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-18T07:10:13.000Z"
+    },
+    {
+      "id": "ccdb63c0a00c",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-15T17:30:00.000Z"
+    },
+    {
+      "id": "2e199465d5a5",
+      "title": "How scientists really use AI, according to new data",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-15T15:00:00.000Z"
+    },
+    {
+      "id": "250e31252cdf",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
       "category": [
         "industry"
       ],
-      "score": 3,
-      "publishedAt": "2026-12-26T05:00:00.000Z"
+      "score": 2,
+      "publishedAt": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "id": "c53d1b0750b2",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "id": "42e7fe195b3b",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "id": "129a4bc34819",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "82f3eeea0c53",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "summary": "",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "id": "99eb9ee247d1",
+      "title": "How to build and maintain an agentic evaluation",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "id": "12960046aa40",
+      "title": "Build specialized multimodal models with LFM3",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-27T17:16:52.000Z"
+    },
+    {
+      "id": "737f413af0b7",
+      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+      "summary": "",
+      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-22T22:24:34.000Z"
+    },
+    {
+      "id": "2035386f90b7",
+      "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-10-02T04:01:31.000Z"
+    },
+    {
+      "id": "1f4a554892a3",
+      "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+      "summary": "",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 2,
+      "publishedAt": "2026-09-29T13:07:00.000Z"
+    },
+    {
+      "id": "450777b1effa",
+      "title": "0x0funky / agent-sprite-forge (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-27T05:06:06.000Z"
+    },
+    {
+      "id": "4a8412a69550",
+      "title": "opendatalab / MinerU (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-27T05:06:06.000Z"
+    },
+    {
+      "id": "58391fbc9668",
+      "title": "agegr / pi-web (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Web UI for the pi coding agent",
+      "url": "https://github.com/agegr/pi-web",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-27T05:06:06.000Z"
+    },
+    {
+      "id": "951ae01bd659",
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#039;s voice, accent and all",
+      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#039;s voice, accent and all appeared first on The Decoder .",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-26T10:19:36.000Z"
+    },
+    {
+      "id": "add869dbb366",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-21T17:08:49.000Z"
+    },
+    {
+      "id": "e373f6eb672f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-18T16:00:00.000Z"
     }
   ]
 }
