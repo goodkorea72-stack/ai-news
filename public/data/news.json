@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T06:38:56.325Z",
-  "nextUpdate": "2026-12-29T18:00:00.000Z",
+  "generatedAt": "2026-12-29T19:47:25.244Z",
+  "nextUpdate": "2026-12-30T07:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 151,
+  "totalCollected": 141,
   "articleCount": 60,
   "articles": [
     {
@@ -24,22 +24,6 @@
       "publishedAt": "2026-12-21T23:47:39.000Z"
     },
     {
-      "id": "62b544bf4846",
-      "title": "yushui2022 / Moltskin-Browser (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
-    },
-    {
       "id": "a0a3a9608043",
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
       "summary": "",
@@ -53,20 +37,6 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
-      "id": "080009f5ebf4",
-      "title": "AI models think GPT-6.2 Astra is hilarious, humans don&#039;t",
-      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don&#039;t ap",
-      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-27T15:09:44.000Z"
     },
     {
       "id": "f4371b72042e",
@@ -153,22 +123,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
-    },
-    {
-      "id": "ad599249dfe7",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding ag",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-28T18:41:12.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
       "id": "c81f68bcecc6",
@@ -186,47 +141,19 @@
       "publishedAt": "2026-12-17T17:52:43.000Z"
     },
     {
-      "id": "6fb03bc20d42",
-      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-      "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeare",
-      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "3da8c31838e6",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
       "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-28T15:38:17.000Z"
-    },
-    {
-      "id": "d96e066d99a9",
-      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encr",
-      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-27T18:35:03.000Z"
-    },
-    {
-      "id": "a8e0470b5dbc",
-      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data faile",
-      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
+        "new_model",
         "industry"
       ],
       "score": 4,
-      "publishedAt": "2026-12-27T14:19:17.000Z"
+      "publishedAt": "2026-12-29T15:00:00.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -271,6 +198,20 @@
       ],
       "score": 4,
       "publishedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "id": "d5c77fe0a0af",
+      "title": "infiniflow / ragflow (Go)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -455,35 +396,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
-    },
-    {
-      "id": "a7022d1f2c27",
-      "title": "sergebulaev / linkedin-skills (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
-    },
-    {
-      "id": "c2b719134633",
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "summary": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abr",
-      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-28T11:11:06.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
       "id": "064dcc049278",
@@ -607,20 +520,6 @@
       "publishedAt": "2026-12-08T17:00:00.000Z"
     },
     {
-      "id": "42e7fe195b3b",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-07T18:00:00.000Z"
-    },
-    {
       "id": "129a4bc34819",
       "title": "Evaluating agents entirely on the Hub",
       "summary": "",
@@ -730,7 +629,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
       "id": "b60380232928",
@@ -744,13 +643,13 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
-      "id": "8953357a1d85",
-      "title": "NVIDIA / warp (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "url": "https://github.com/NVIDIA/warp",
+      "id": "54e36ffe67bc",
+      "title": "shinyobjectz / raea (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "url": "https://github.com/shinyobjectz/raea",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -758,13 +657,13 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
-      "id": "bffacfc7156a",
-      "title": "lusor-ai / lusor (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "url": "https://github.com/lusor-ai/lusor",
+      "id": "d8cccf393c50",
+      "title": "mattpocock / skills (Shell)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -772,13 +671,13 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
-      "id": "4a8412a69550",
-      "title": "opendatalab / MinerU (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
+      "id": "de165929c39e",
+      "title": "pbakaus / impeccable (Rust)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "url": "https://github.com/pbakaus/impeccable",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -786,63 +685,35 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T06:38:56.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
-      "id": "4b9d4bd6e3f1",
-      "title": "Users could be liable for what AI agents do, even when they have little control over them",
-      "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be l",
-      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "9771a3302f34",
+      "title": "NousResearch / hermes-agent (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-28T15:14:57.000Z"
+      "publishedAt": "2026-12-29T19:47:11.000Z"
     },
     {
-      "id": "06c81c990152",
-      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
-      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
+      "id": "5799487d99d7",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-28T11:45:23.000Z"
-    },
-    {
-      "id": "b26bf6becbc5",
-      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
-      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are stan",
-      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-28T10:24:36.000Z"
-    },
-    {
-      "id": "908657ece581",
-      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
-      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns",
-      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-28T09:00:37.000Z"
+      "publishedAt": "2026-12-29T15:00:00.000Z"
     },
     {
       "id": "add869dbb366",
@@ -871,6 +742,132 @@
       ],
       "score": 1,
       "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "02eedafab6b3",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "id": "931b70896278",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "id": "754908cf5b5f",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-10T16:00:00.000Z"
+    },
+    {
+      "id": "86ac42233dbc",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "id": "5ac156258ba2",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "summary": "",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "9ccedd4456f6",
+      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qvac/botpsy",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-11-11T05:01:16.000Z"
+    },
+    {
+      "id": "2619b8938696",
+      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+      "summary": "",
+      "url": "https://huggingface.co/blog/token-pooling",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "id": "8252d6b54783",
+      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+      "summary": "",
+      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-10-21T17:35:36.000Z"
+    },
+    {
+      "id": "337b479f8449",
+      "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+      "summary": "",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-10-13T17:05:48.000Z"
     }
   ]
 }
