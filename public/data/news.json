@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T22:12:11.532Z",
-  "nextUpdate": "2026-12-29T10:00:00.000Z",
+  "generatedAt": "2026-12-29T06:38:56.325Z",
+  "nextUpdate": "2026-12-29T18:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 171,
+  "totalCollected": 151,
   "articleCount": 60,
   "articles": [
     {
@@ -37,7 +37,7 @@
         "industry"
       ],
       "score": 7,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
     },
     {
       "id": "a0a3a9608043",
@@ -53,36 +53,6 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
-      "id": "b77674604448",
-      "title": "Open-source AI trading bot running rule-based strategies vs. the market",
-      "summary": "Article URL: https://github.com/RenwayAILab/automated-ai-trading-bot Comments URL: https://news.ycombinator.com/item?id=51094188 Points: 3 # Comments: 0",
-      "url": "https://github.com/RenwayAILab/automated-ai-trading-bot",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-28T20:59:04.000Z"
-    },
-    {
-      "id": "8f98e9c2a912",
-      "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
-      "summary": "Hi HN, two weeks ago, OpenAI released Skydive. It's really powerful and amazing, I think. But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they had different problems, so I decided to develop my own. After several days and nights of development on Kalino, I finished a version I thought was pretty good an",
-      "url": "https://github.com/anycua/kalino",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-28T20:35:45.000Z"
     },
     {
       "id": "080009f5ebf4",
@@ -183,7 +153,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
     },
     {
       "id": "ad599249dfe7",
@@ -214,36 +184,6 @@
       ],
       "score": 5,
       "publishedAt": "2026-12-17T17:52:43.000Z"
-    },
-    {
-      "id": "85ea0d558cd8",
-      "title": "RedClaw, an open-source red team for AI agents",
-      "summary": "Article URL: https://github.com/1clawAI/redclaw Comments URL: https://news.ycombinator.com/item?id=51093775 Points: 11 # Comments: 2",
-      "url": "https://github.com/1clawAI/redclaw",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-28T20:32:51.000Z"
-    },
-    {
-      "id": "3ed8f8b482d7",
-      "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
-      "summary": "Article URL: https://research.bioscope.ai/posts/agentic-weight-space-pruning/ Comments URL: https://news.ycombinator.com/item?id=51093726 Points: 2 # Comments: 0",
-      "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-28T20:29:28.000Z"
     },
     {
       "id": "6fb03bc20d42",
@@ -331,48 +271,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "e0176712222f",
-      "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
-      "summary": "I built Domegle, a decentralized alternative to Omegle that lets you video chat with random strangers over a peer-to-peer network. After Omegle shut down, many alternatives added accounts, subscriptions or ads. And even a perfect one would still depend on one person or company to keep it running. So I decided to build one where even if I shut down my website tomorrow, people could continue using t",
-      "url": "https://news.ycombinator.com/item?id=51095001",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-28T21:52:42.000Z"
-    },
-    {
-      "id": "939f16bfb577",
-      "title": "OpenHawk – PostHog alternative that's easier to self-host, and open source",
-      "summary": "Article URL: https://github.com/every-app/openhawk Comments URL: https://news.ycombinator.com/item?id=51094709 Points: 3 # Comments: 0",
-      "url": "https://github.com/every-app/openhawk",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-28T21:33:12.000Z"
-    },
-    {
-      "id": "8f5dce14b64a",
-      "title": "Show HN: Sukoon, an open source background noise remover for video and audio",
-      "summary": "Article URL: https://ahegazy0.github.io/sukoon/ Comments URL: https://news.ycombinator.com/item?id=51093545 Points: 2 # Comments: 0",
-      "url": "https://ahegazy0.github.io/sukoon/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-28T20:19:19.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -557,7 +455,7 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
     },
     {
       "id": "a7022d1f2c27",
@@ -571,21 +469,7 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
-    },
-    {
-      "id": "03d73a765f8a",
-      "title": "Agent sandboxes, benchmarked: process sandboxes, gVisor, and microVMs",
-      "summary": "Article URL: https://www.agentconnect.md/blog/agent-sandbox-microvm-benchmarks/ Comments URL: https://news.ycombinator.com/item?id=51095222 Points: 2 # Comments: 0",
-      "url": "https://www.agentconnect.md/blog/agent-sandbox-microvm-benchmarks/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-28T22:08:14.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
     },
     {
       "id": "c2b719134633",
@@ -846,7 +730,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
     },
     {
       "id": "b60380232928",
@@ -860,7 +744,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
     },
     {
       "id": "8953357a1d85",
@@ -874,7 +758,119 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-28T22:12:10.000Z"
+      "publishedAt": "2026-12-29T06:38:56.000Z"
+    },
+    {
+      "id": "bffacfc7156a",
+      "title": "lusor-ai / lusor (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-29T06:38:56.000Z"
+    },
+    {
+      "id": "4a8412a69550",
+      "title": "opendatalab / MinerU (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-29T06:38:56.000Z"
+    },
+    {
+      "id": "4b9d4bd6e3f1",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be l",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-28T15:14:57.000Z"
+    },
+    {
+      "id": "06c81c990152",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in January 2027 appeared first on The Decoder .",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-28T11:45:23.000Z"
+    },
+    {
+      "id": "b26bf6becbc5",
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are stan",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-28T10:24:36.000Z"
+    },
+    {
+      "id": "908657ece581",
+      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns",
+      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-28T09:00:37.000Z"
+    },
+    {
+      "id": "add869dbb366",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-21T17:08:49.000Z"
+    },
+    {
+      "id": "e373f6eb672f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-18T16:00:00.000Z"
     }
   ]
 }
