@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T19:47:25.244Z",
-  "nextUpdate": "2026-12-30T07:00:00.000Z",
+  "generatedAt": "2026-12-30T05:44:04.788Z",
+  "nextUpdate": "2026-12-30T17:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 141,
+  "totalCollected": 151,
   "articleCount": 60,
   "articles": [
     {
@@ -123,7 +123,22 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
+    },
+    {
+      "id": "ad599249dfe7",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding ag",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-28T18:41:12.000Z"
     },
     {
       "id": "c81f68bcecc6",
@@ -154,6 +169,63 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "id": "cab6e168c9de",
+      "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
+      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly colle",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-29T14:02:07.000Z"
+    },
+    {
+      "id": "c87638c2fa5e",
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The a",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-29T11:00:10.000Z"
+    },
+    {
+      "id": "f2e5885fc5f0",
+      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI c",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-29T10:16:13.000Z"
+    },
+    {
+      "id": "6fb03bc20d42",
+      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeare",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-28T15:38:17.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -211,7 +283,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -396,7 +468,49 @@
         "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
+    },
+    {
+      "id": "079d253a9b58",
+      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-29T19:06:07.000Z"
+    },
+    {
+      "id": "b2a20c10edea",
+      "title": "Hacker steals code from two of Google&#039;s Gemini AI models",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The a",
+      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-29T17:35:23.000Z"
+    },
+    {
+      "id": "b88e9ae4aa8a",
+      "title": "OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your br",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-29T09:35:14.000Z"
     },
     {
       "id": "064dcc049278",
@@ -445,23 +559,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-12-21T16:00:00.000Z"
-    },
-    {
-      "id": "db6481e2f132",
-      "title": "llm-openai-via-codex 0.1a1",
-      "summary": "",
-      "url": {
-        "@_href": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-        "@_rel": "alternate"
-      },
-      "source": "Simon Willison",
-      "sourceId": "simonwillison",
-      "icon": "🧪",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-18T07:10:13.000Z"
     },
     {
       "id": "ccdb63c0a00c",
@@ -629,7 +726,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "b60380232928",
@@ -643,12 +740,12 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "54e36ffe67bc",
       "title": "shinyobjectz / raea (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "url": "https://github.com/shinyobjectz/raea",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
@@ -657,7 +754,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "d8cccf393c50",
@@ -671,7 +768,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "de165929c39e",
@@ -685,7 +782,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "9771a3302f34",
@@ -699,7 +796,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-29T19:47:11.000Z"
+      "publishedAt": "2026-12-30T05:44:04.000Z"
     },
     {
       "id": "5799487d99d7",
@@ -714,6 +811,20 @@
       ],
       "score": 1,
       "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "id": "4b9d4bd6e3f1",
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be l",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-28T15:14:57.000Z"
     },
     {
       "id": "add869dbb366",
@@ -756,118 +867,6 @@
       ],
       "score": 1,
       "publishedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "id": "931b70896278",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "id": "754908cf5b5f",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-10T16:00:00.000Z"
-    },
-    {
-      "id": "86ac42233dbc",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "id": "5ac156258ba2",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-11-25T00:00:00.000Z"
-    },
-    {
-      "id": "9ccedd4456f6",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "summary": "",
-      "url": "https://huggingface.co/blog/qvac/botpsy",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-11-11T05:01:16.000Z"
-    },
-    {
-      "id": "2619b8938696",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "summary": "",
-      "url": "https://huggingface.co/blog/token-pooling",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-11-11T00:00:00.000Z"
-    },
-    {
-      "id": "8252d6b54783",
-      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-      "summary": "",
-      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-10-21T17:35:36.000Z"
-    },
-    {
-      "id": "337b479f8449",
-      "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
-      "summary": "",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-10-13T17:05:48.000Z"
     }
   ]
 }
