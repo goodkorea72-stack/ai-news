@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T05:44:04.788Z",
-  "nextUpdate": "2026-12-30T17:00:00.000Z",
+  "generatedAt": "2026-12-30T19:15:54.133Z",
+  "nextUpdate": "2026-12-31T07:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 151,
+  "totalCollected": 156,
   "articleCount": 60,
   "articles": [
     {
@@ -24,6 +24,37 @@
       "publishedAt": "2026-12-21T23:47:39.000Z"
     },
     {
+      "id": "62b544bf4846",
+      "title": "yushui2022 / Moltskin-Browser (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "new_model",
+        "industry"
+      ],
+      "score": 7,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "59f8dc529cd5",
+      "title": "Elon Musk&#039;s SpaceXSI reportedly trained Grok on Claude&#039;s answers",
+      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. The article Elon Musk&#039;s SpaceXSI reportedly trained Grok on Claude&#039;s answ",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 7,
+      "publishedAt": "2026-12-30T17:35:15.000Z"
+    },
+    {
       "id": "a0a3a9608043",
       "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
       "summary": "",
@@ -37,6 +68,20 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "id": "c506a3879f58",
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-30T11:21:33.000Z"
     },
     {
       "id": "f4371b72042e",
@@ -111,25 +156,10 @@
       "publishedAt": "2026-10-29T00:00:00.000Z"
     },
     {
-      "id": "3e8fe4c0bd40",
-      "title": "thisnick / agent-wechat (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
-    },
-    {
-      "id": "ad599249dfe7",
-      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding ag",
-      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "id": "8aaa7fb29773",
+      "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to sel",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -138,7 +168,22 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-28T18:41:12.000Z"
+      "publishedAt": "2026-12-30T14:46:24.000Z"
+    },
+    {
+      "id": "820dde0139c2",
+      "title": "Alphabet calls the Gemini code theft \"material\" but won&#039;t say whether model weights were stolen too",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The a",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "new_model"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-30T10:08:23.000Z"
     },
     {
       "id": "c81f68bcecc6",
@@ -154,6 +199,21 @@
       ],
       "score": 5,
       "publishedAt": "2026-12-17T17:52:43.000Z"
+    },
+    {
+      "id": "e0cfff6fa6a7",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder .",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-30T13:26:54.000Z"
     },
     {
       "id": "3da8c31838e6",
@@ -183,49 +243,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-29T14:02:07.000Z"
-    },
-    {
-      "id": "c87638c2fa5e",
-      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
-      "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The a",
-      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-29T11:00:10.000Z"
-    },
-    {
-      "id": "f2e5885fc5f0",
-      "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
-      "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI c",
-      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-29T10:16:13.000Z"
-    },
-    {
-      "id": "6fb03bc20d42",
-      "title": "Anthropic faces criticism over hidden data collection in Claude apps",
-      "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeare",
-      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-28T15:38:17.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -283,7 +300,22 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "488d002922f9",
+      "title": "coreyhaines31 / marketingskills (JavaScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "new_model",
+        "industry"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -457,18 +489,18 @@
       "publishedAt": "2026-09-28T09:44:05.000Z"
     },
     {
-      "id": "adf4bf7b275e",
-      "title": "Panniantong / Agent-Reach (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "url": "https://github.com/Panniantong/Agent-Reach",
+      "id": "7bc87b938583",
+      "title": "OpenBMB / VoxCPM (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "url": "https://github.com/OpenBMB/VoxCPM",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
       "category": [
-        "industry"
+        "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
+      "publishedAt": "2026-12-30T19:15:41.000Z"
     },
     {
       "id": "079d253a9b58",
@@ -483,34 +515,6 @@
       ],
       "score": 2,
       "publishedAt": "2026-12-29T19:06:07.000Z"
-    },
-    {
-      "id": "b2a20c10edea",
-      "title": "Hacker steals code from two of Google&#039;s Gemini AI models",
-      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The a",
-      "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-29T17:35:23.000Z"
-    },
-    {
-      "id": "b88e9ae4aa8a",
-      "title": "OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your browser",
-      "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI&#039;s Codex Cloud brings live previews of iPhone and iPad apps to your br",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-29T09:35:14.000Z"
     },
     {
       "id": "064dcc049278",
@@ -726,35 +730,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
-    },
-    {
-      "id": "b60380232928",
-      "title": "BitterSecurity / Decepticon (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
-    },
-    {
-      "id": "54e36ffe67bc",
-      "title": "shinyobjectz / raea (TypeScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "url": "https://github.com/shinyobjectz/raea",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
+      "publishedAt": "2026-12-30T19:15:41.000Z"
     },
     {
       "id": "d8cccf393c50",
@@ -768,7 +744,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
+      "publishedAt": "2026-12-30T19:15:41.000Z"
     },
     {
       "id": "de165929c39e",
@@ -782,7 +758,91 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "b60380232928",
+      "title": "BitterSecurity / Decepticon (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "8fac3e1e4c77",
+      "title": "thisnick / agent-wechat (HTML)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Paused. Updates: thisnick.me/updates",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "4a8412a69550",
+      "title": "opendatalab / MinerU (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "afc24024fc7a",
+      "title": "firecrawl / firecrawl (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "b543c31678ad",
+      "title": "obra / superpowers (Shell)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
+    },
+    {
+      "id": "05d44578d186",
+      "title": "physicsdolphin / nv-uefi-unlocker (Rust)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-30T19:15:41.000Z"
     },
     {
       "id": "9771a3302f34",
@@ -796,27 +856,13 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T05:44:04.000Z"
+      "publishedAt": "2026-12-30T19:15:41.000Z"
     },
     {
-      "id": "5799487d99d7",
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-29T15:00:00.000Z"
-    },
-    {
-      "id": "4b9d4bd6e3f1",
-      "title": "Users could be liable for what AI agents do, even when they have little control over them",
-      "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be l",
-      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "id": "ec7cef3ac740",
+      "title": "When AI agents call, South Korea says it&#039;s OK to hang up",
+      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it&#039;s OK to hang up appeared first on The Decoder .",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -824,49 +870,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-28T15:14:57.000Z"
-    },
-    {
-      "id": "add869dbb366",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-21T17:08:49.000Z"
-    },
-    {
-      "id": "e373f6eb672f",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI",
-      "sourceId": "google_ai",
-      "icon": "🔵",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-18T16:00:00.000Z"
-    },
-    {
-      "id": "02eedafab6b3",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "summary": "",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-17T00:00:00.000Z"
+      "publishedAt": "2026-12-30T16:38:56.000Z"
     }
   ]
 }
