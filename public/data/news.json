@@ -1,11 +1,26 @@
 {
-  "generatedAt": "2026-12-30T19:15:54.133Z",
-  "nextUpdate": "2026-12-31T07:00:00.000Z",
+  "generatedAt": "2026-12-31T05:45:24.490Z",
+  "nextUpdate": "2026-12-31T17:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 156,
+  "totalCollected": 176,
   "articleCount": 60,
   "articles": [
+    {
+      "id": "3dc33753a7f1",
+      "title": "The state of Rust LLM inference",
+      "summary": "A long time ago I wanted to use my two 3090's to run LLMs locally for coding projects, and couldn't get speed parity with https://github.com/EricLBuehler/mistral.rs. Opened an issue about it but they couldn't reproduce, and so I ended up building a wrapper for llama.cpp so I could use it from Rust. I've been dreading updating after so long (seriously I had like \\~2k lines of code for a simple requ",
+      "url": "https://news.ycombinator.com/item?id=51128386",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 8,
+      "publishedAt": "2026-12-31T03:48:26.000Z"
+    },
     {
       "id": "2336e71328f9",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -37,7 +52,7 @@
         "industry"
       ],
       "score": 7,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "59f8dc529cd5",
@@ -68,6 +83,21 @@
       ],
       "score": 7,
       "publishedAt": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "id": "3ab43aa32f04",
+      "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+      "summary": "Hi HN, We built Realdetector MCP ( https://mcp.realdetector.ai , Official MCP Registry: ai.realdetector/mcp, open-source bridge & blueprints: https://github.com/jommas/realdetector-mcp ) - a hosted Streamable HTTP MCP server and deterministic REST API that acts as an independent verification gate before autonomous agents issue refunds, approve expenses, advance interview candidates, or pay creator",
+      "url": "https://realdetector.ai/agents",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 6,
+      "publishedAt": "2026-12-31T04:04:47.000Z"
     },
     {
       "id": "c506a3879f58",
@@ -300,7 +330,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "488d002922f9",
@@ -315,7 +345,7 @@
         "industry"
       ],
       "score": 3,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -500,7 +530,21 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
+    },
+    {
+      "id": "9db460aadd07",
+      "title": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+      "summary": "Article URL: https://sgyal.ai/ Comments URL: https://news.ycombinator.com/item?id=51128256 Points: 1 # Comments: 1",
+      "url": "https://sgyal.ai/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-31T03:31:53.000Z"
     },
     {
       "id": "079d253a9b58",
@@ -730,7 +774,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "d8cccf393c50",
@@ -744,7 +788,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "de165929c39e",
@@ -758,7 +802,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "b60380232928",
@@ -772,7 +816,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "8fac3e1e4c77",
@@ -786,7 +830,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "4a8412a69550",
@@ -800,7 +844,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "afc24024fc7a",
@@ -814,7 +858,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "b543c31678ad",
@@ -828,49 +872,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
-    },
-    {
-      "id": "05d44578d186",
-      "title": "physicsdolphin / nv-uefi-unlocker (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
-    },
-    {
-      "id": "9771a3302f34",
-      "title": "NousResearch / hermes-agent (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-30T19:15:41.000Z"
-    },
-    {
-      "id": "ec7cef3ac740",
-      "title": "When AI agents call, South Korea says it&#039;s OK to hang up",
-      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it&#039;s OK to hang up appeared first on The Decoder .",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-30T16:38:56.000Z"
+      "publishedAt": "2026-12-31T05:45:21.000Z"
     }
   ]
 }
