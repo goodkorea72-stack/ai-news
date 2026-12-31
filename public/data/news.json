@@ -1,26 +1,11 @@
 {
-  "generatedAt": "2026-12-31T05:45:24.490Z",
-  "nextUpdate": "2026-12-31T17:00:00.000Z",
+  "generatedAt": "2026-12-31T19:41:27.335Z",
+  "nextUpdate": "2027-01-01T07:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 176,
+  "totalCollected": 171,
   "articleCount": 60,
   "articles": [
-    {
-      "id": "3dc33753a7f1",
-      "title": "The state of Rust LLM inference",
-      "summary": "A long time ago I wanted to use my two 3090's to run LLMs locally for coding projects, and couldn't get speed parity with https://github.com/EricLBuehler/mistral.rs. Opened an issue about it but they couldn't reproduce, and so I ended up building a wrapper for llama.cpp so I could use it from Rust. I've been dreading updating after so long (seriously I had like \\~2k lines of code for a simple requ",
-      "url": "https://news.ycombinator.com/item?id=51128386",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 8,
-      "publishedAt": "2026-12-31T03:48:26.000Z"
-    },
     {
       "id": "2336e71328f9",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
@@ -37,22 +22,6 @@
       ],
       "score": 8,
       "publishedAt": "2026-12-21T23:47:39.000Z"
-    },
-    {
-      "id": "62b544bf4846",
-      "title": "yushui2022 / Moltskin-Browser (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "open_source",
-        "new_model",
-        "industry"
-      ],
-      "score": 7,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
     },
     {
       "id": "59f8dc529cd5",
@@ -85,25 +54,10 @@
       "publishedAt": "2026-10-15T00:00:00.000Z"
     },
     {
-      "id": "3ab43aa32f04",
-      "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
-      "summary": "Hi HN, We built Realdetector MCP ( https://mcp.realdetector.ai , Official MCP Registry: ai.realdetector/mcp, open-source bridge & blueprints: https://github.com/jommas/realdetector-mcp ) - a hosted Streamable HTTP MCP server and deterministic REST API that acts as an independent verification gate before autonomous agents issue refunds, approve expenses, advance interview candidates, or pay creator",
-      "url": "https://realdetector.ai/agents",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source",
-        "industry"
-      ],
-      "score": 6,
-      "publishedAt": "2026-12-31T04:04:47.000Z"
-    },
-    {
-      "id": "c506a3879f58",
-      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder .",
-      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "id": "a631b9f1e79b",
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinki",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -111,7 +65,7 @@
         "new_model"
       ],
       "score": 6,
-      "publishedAt": "2026-12-30T11:21:33.000Z"
+      "publishedAt": "2026-12-31T13:59:56.000Z"
     },
     {
       "id": "f4371b72042e",
@@ -186,6 +140,21 @@
       "publishedAt": "2026-10-29T00:00:00.000Z"
     },
     {
+      "id": "fdec8af43d93",
+      "title": "bytedance / deer-flow (Python)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "url": "https://github.com/bytedance/deer-flow",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "open_source",
+        "industry"
+      ],
+      "score": 5,
+      "publishedAt": "2026-12-31T19:41:15.000Z"
+    },
+    {
       "id": "8aaa7fb29773",
       "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
       "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to sel",
@@ -201,21 +170,6 @@
       "publishedAt": "2026-12-30T14:46:24.000Z"
     },
     {
-      "id": "820dde0139c2",
-      "title": "Alphabet calls the Gemini code theft \"material\" but won&#039;t say whether model weights were stolen too",
-      "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The a",
-      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "open_source",
-        "new_model"
-      ],
-      "score": 5,
-      "publishedAt": "2026-12-30T10:08:23.000Z"
-    },
-    {
       "id": "c81f68bcecc6",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "summary": "",
@@ -229,6 +183,20 @@
       ],
       "score": 5,
       "publishedAt": "2026-12-17T17:52:43.000Z"
+    },
+    {
+      "id": "cd274c167a6e",
+      "title": "Washington&#039;s latest encryption warning names the algorithms companies should replace first",
+      "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed t",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 4,
+      "publishedAt": "2026-12-31T09:55:57.000Z"
     },
     {
       "id": "e0cfff6fa6a7",
@@ -259,20 +227,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-12-29T15:00:00.000Z"
-    },
-    {
-      "id": "cab6e168c9de",
-      "title": "Anthropic apologizes for secretly collecting Claude users&#039; device data and says it&#039;s deleting it",
-      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly colle",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "source": "The Decoder",
-      "sourceId": "the_decoder",
-      "icon": "🔍",
-      "category": [
-        "new_model"
-      ],
-      "score": 4,
-      "publishedAt": "2026-12-29T14:02:07.000Z"
     },
     {
       "id": "2ac582850fbe",
@@ -319,33 +273,46 @@
       "publishedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "d5c77fe0a0af",
-      "title": "infiniflow / ragflow (Go)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "url": "https://github.com/infiniflow/ragflow",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "25b61f82c69c",
+      "title": "River-1-Base: a 2.66T-parameter open-weight model",
+      "summary": "Article URL: https://twitter.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51137363 Points: 3 # Comments: 0",
+      "url": "https://twitter.com/river_ai_inc/status/2138699338805301254",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
       "category": [
-        "industry"
+        "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:10:04.000Z"
     },
     {
-      "id": "488d002922f9",
-      "title": "coreyhaines31 / marketingskills (JavaScript)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
+      "id": "d236d5dfb135",
+      "title": "Verna Studio – Open-source video editor built on Kdenlive and MLT",
+      "summary": "Article URL: https://github.com/Dev-Krisu/verna-studio Comments URL: https://news.ycombinator.com/item?id=51137279 Points: 1 # Comments: 0",
+      "url": "https://github.com/Dev-Krisu/verna-studio",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
       "category": [
-        "new_model",
-        "industry"
+        "open_source"
       ],
       "score": 3,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:04:55.000Z"
+    },
+    {
+      "id": "b7e034f04472",
+      "title": "River-1-Base (2.66T-parameter open-weight model)",
+      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 32 # Comments: 3",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "open_source"
+      ],
+      "score": 3,
+      "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -504,53 +471,24 @@
       "publishedAt": "2026-10-29T13:37:07.000Z"
     },
     {
-      "id": "858945812f14",
-      "title": "Holo4: powering generalist computer-use agents",
-      "summary": "",
-      "url": "https://huggingface.co/blog/Hcompany/holo4",
-      "source": "Hugging Face",
-      "sourceId": "huggingface",
-      "icon": "🤗",
-      "category": [
-        "new_model",
-        "industry"
-      ],
-      "score": 3,
-      "publishedAt": "2026-09-28T09:44:05.000Z"
-    },
-    {
-      "id": "7bc87b938583",
-      "title": "OpenBMB / VoxCPM (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "url": "https://github.com/OpenBMB/VoxCPM",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "new_model"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
-    },
-    {
-      "id": "9db460aadd07",
-      "title": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
-      "summary": "Article URL: https://sgyal.ai/ Comments URL: https://news.ycombinator.com/item?id=51128256 Points: 1 # Comments: 1",
-      "url": "https://sgyal.ai/",
+      "id": "d91cabd26a59",
+      "title": "Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
+      "summary": "Sharing a playbook and CLI built with coding agents on how to optimize websites for AI-agent web ranking. Turns out just saying \"optimize my website\" doesn't cut it. Using public free leaderboards, I was able to refine this and get a website consistently in the top 1% (Top 10 on HubSpot's agentfirst.ai/leaderboard). Wanted to share, as too many of my friends have websites that just are not coming ",
+      "url": "https://github.com/fritzpaz/agent-web-ranker",
       "source": "Hacker News",
       "sourceId": "hn",
       "icon": "🐝",
       "category": [
-        "new_model"
+        "industry"
       ],
       "score": 2,
-      "publishedAt": "2026-12-31T03:31:53.000Z"
+      "publishedAt": "2026-12-31T18:38:48.000Z"
     },
     {
-      "id": "079d253a9b58",
-      "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder .",
-      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "id": "e7e63df61690",
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more com",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
       "source": "The Decoder",
       "sourceId": "the_decoder",
       "icon": "🔍",
@@ -558,7 +496,35 @@
         "new_model"
       ],
       "score": 2,
-      "publishedAt": "2026-12-29T19:06:07.000Z"
+      "publishedAt": "2026-12-31T13:31:12.000Z"
+    },
+    {
+      "id": "4f4cc784b3cc",
+      "title": "Changing one word flips AI detector Pangram&#039;s verdict from 100 percent AI to fully human",
+      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram&#039;s verdict from 100 percent AI to fully human appeared first on The Decoder .",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-31T12:33:29.000Z"
+    },
+    {
+      "id": "f39c6c6d367a",
+      "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft. The article Anthropic fends off hackers as CEO Dario Amo",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
+      "category": [
+        "new_model"
+      ],
+      "score": 2,
+      "publishedAt": "2026-12-31T11:07:55.000Z"
     },
     {
       "id": "064dcc049278",
@@ -774,7 +740,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:41:15.000Z"
     },
     {
       "id": "d8cccf393c50",
@@ -788,13 +754,13 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:41:15.000Z"
     },
     {
-      "id": "de165929c39e",
-      "title": "pbakaus / impeccable (Rust)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "url": "https://github.com/pbakaus/impeccable",
+      "id": "354ccbbc7e97",
+      "title": "KeygraphHQ / shannon (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "url": "https://github.com/KeygraphHQ/shannon",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -802,35 +768,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
-    },
-    {
-      "id": "b60380232928",
-      "title": "BitterSecurity / Decepticon (Python)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
-    },
-    {
-      "id": "8fac3e1e4c77",
-      "title": "thisnick / agent-wechat (HTML)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: Paused. Updates: thisnick.me/updates",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "source": "GitHub Trending",
-      "sourceId": "github_trending",
-      "icon": "🐙",
-      "category": [
-        "industry"
-      ],
-      "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:41:15.000Z"
     },
     {
       "id": "4a8412a69550",
@@ -844,7 +782,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:41:15.000Z"
     },
     {
       "id": "afc24024fc7a",
@@ -858,13 +796,13 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:41:15.000Z"
     },
     {
-      "id": "b543c31678ad",
-      "title": "obra / superpowers (Shell)",
-      "summary": "GitHub 인기 오픈소스 프로젝트: An agentic skills framework & software development methodology that works.",
-      "url": "https://github.com/obra/superpowers",
+      "id": "54e36ffe67bc",
+      "title": "shinyobjectz / raea (TypeScript)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "url": "https://github.com/shinyobjectz/raea",
       "source": "GitHub Trending",
       "sourceId": "github_trending",
       "icon": "🐙",
@@ -872,7 +810,63 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T05:45:21.000Z"
+      "publishedAt": "2026-12-31T19:41:15.000Z"
+    },
+    {
+      "id": "93662c0074aa",
+      "title": "hatchet-dev / hatchet (Go)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-31T19:41:15.000Z"
+    },
+    {
+      "id": "05d44578d186",
+      "title": "physicsdolphin / nv-uefi-unlocker (Rust)",
+      "summary": "GitHub 인기 오픈소스 프로젝트: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "source": "GitHub Trending",
+      "sourceId": "github_trending",
+      "icon": "🐙",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-31T19:41:15.000Z"
+    },
+    {
+      "id": "7eb9ab2328de",
+      "title": "Ask your agent: what kind of boss are you?",
+      "summary": "Article URL: https://markbase.so/boss Comments URL: https://news.ycombinator.com/item?id=51137349 Points: 1 # Comments: 1",
+      "url": "https://markbase.so/boss",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-31T19:09:09.000Z"
+    },
+    {
+      "id": "7527838ded61",
+      "title": "AI-OFFICE, where a coding agent needs an exit code to say done",
+      "summary": "Article URL: https://github.com/SOCRAMbt/AI-OFFICE Comments URL: https://news.ycombinator.com/item?id=51137191 Points: 1 # Comments: 0",
+      "url": "https://github.com/SOCRAMbt/AI-OFFICE",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "icon": "🐝",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-31T18:58:33.000Z"
     }
   ]
 }
