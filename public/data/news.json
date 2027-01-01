@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T19:41:27.335Z",
-  "nextUpdate": "2027-01-01T07:00:00.000Z",
+  "generatedAt": "2027-01-01T06:06:08.004Z",
+  "nextUpdate": "2027-01-01T18:00:00.000Z",
   "intervalHours": 12,
   "timezone": "Asia/Seoul",
-  "totalCollected": 171,
+  "totalCollected": 151,
   "articleCount": 60,
   "articles": [
     {
@@ -152,7 +152,7 @@
         "industry"
       ],
       "score": 5,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "8aaa7fb29773",
@@ -271,48 +271,6 @@
       ],
       "score": 4,
       "publishedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "25b61f82c69c",
-      "title": "River-1-Base: a 2.66T-parameter open-weight model",
-      "summary": "Article URL: https://twitter.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51137363 Points: 3 # Comments: 0",
-      "url": "https://twitter.com/river_ai_inc/status/2138699338805301254",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-31T19:10:04.000Z"
-    },
-    {
-      "id": "d236d5dfb135",
-      "title": "Verna Studio – Open-source video editor built on Kdenlive and MLT",
-      "summary": "Article URL: https://github.com/Dev-Krisu/verna-studio Comments URL: https://news.ycombinator.com/item?id=51137279 Points: 1 # Comments: 0",
-      "url": "https://github.com/Dev-Krisu/verna-studio",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-31T19:04:55.000Z"
-    },
-    {
-      "id": "b7e034f04472",
-      "title": "River-1-Base (2.66T-parameter open-weight model)",
-      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 32 # Comments: 3",
-      "url": "https://river.ai/river-1-base",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "open_source"
-      ],
-      "score": 3,
-      "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
       "id": "5bdce9ea77e4",
@@ -469,20 +427,6 @@
       ],
       "score": 3,
       "publishedAt": "2026-10-29T13:37:07.000Z"
-    },
-    {
-      "id": "d91cabd26a59",
-      "title": "Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
-      "summary": "Sharing a playbook and CLI built with coding agents on how to optimize websites for AI-agent web ranking. Turns out just saying \"optimize my website\" doesn't cut it. Using public free leaderboards, I was able to refine this and get a website consistently in the top 1% (Top 10 on HubSpot's agentfirst.ai/leaderboard). Wanted to share, as too many of my friends have websites that just are not coming ",
-      "url": "https://github.com/fritzpaz/agent-web-ranker",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
-      "category": [
-        "industry"
-      ],
-      "score": 2,
-      "publishedAt": "2026-12-31T18:38:48.000Z"
     },
     {
       "id": "e7e63df61690",
@@ -740,7 +684,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "d8cccf393c50",
@@ -754,7 +698,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "354ccbbc7e97",
@@ -768,7 +712,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "4a8412a69550",
@@ -782,7 +726,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "afc24024fc7a",
@@ -796,7 +740,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "54e36ffe67bc",
@@ -810,7 +754,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "93662c0074aa",
@@ -824,7 +768,7 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
       "id": "05d44578d186",
@@ -838,35 +782,91 @@
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:41:15.000Z"
+      "publishedAt": "2027-01-01T06:06:06.000Z"
     },
     {
-      "id": "7eb9ab2328de",
-      "title": "Ask your agent: what kind of boss are you?",
-      "summary": "Article URL: https://markbase.so/boss Comments URL: https://news.ycombinator.com/item?id=51137349 Points: 1 # Comments: 1",
-      "url": "https://markbase.so/boss",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "ec7cef3ac740",
+      "title": "When AI agents call, South Korea says it&#039;s OK to hang up",
+      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it&#039;s OK to hang up appeared first on The Decoder .",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "source": "The Decoder",
+      "sourceId": "the_decoder",
+      "icon": "🔍",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T19:09:09.000Z"
+      "publishedAt": "2026-12-30T16:38:56.000Z"
     },
     {
-      "id": "7527838ded61",
-      "title": "AI-OFFICE, where a coding agent needs an exit code to say done",
-      "summary": "Article URL: https://github.com/SOCRAMbt/AI-OFFICE Comments URL: https://news.ycombinator.com/item?id=51137191 Points: 1 # Comments: 0",
-      "url": "https://github.com/SOCRAMbt/AI-OFFICE",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "icon": "🐝",
+      "id": "f6045916d486",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
       "category": [
         "industry"
       ],
       "score": 1,
-      "publishedAt": "2026-12-31T18:58:33.000Z"
+      "publishedAt": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "5799487d99d7",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "id": "add869dbb366",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-21T17:08:49.000Z"
+    },
+    {
+      "id": "e373f6eb672f",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "sourceId": "google_ai",
+      "icon": "🔵",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "02eedafab6b3",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "sourceId": "huggingface",
+      "icon": "🤗",
+      "category": [
+        "industry"
+      ],
+      "score": 1,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
     }
   ]
 }
